@@ -21,6 +21,7 @@ Interactive **Shiny** dashboard to explore the character co-occurrence networks 
 | ├── hp_aliases.csv         # alias -> canonical character name
 | ├── hp_all_nodes_metadata.csv  # house, species, gender, blood status
 └── output/                # generated .rds files used by the app
+```
 
 ## Data
 
