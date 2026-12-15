@@ -36,7 +36,7 @@ Requirements: R >= 4.2 and the packages
 ```r
 install.packages(c("shiny", "bslib", "plotly", "visNetwork", "igraph",
                    "dplyr", "tidyr", "tibble", "base64enc", "fontawesome"))
-
+```
 1. (Optional) regenerate the data, running from the project folder:
    ```r
    source("preparation.R")   # writes the .rds files into output/
