@@ -11,7 +11,8 @@ characters (1).csv
 *.html
 harry_potter_network.R
 harry_potter_network.ipynb
-*.json
+hp_book1_v2.json
+hp_book1.json
 hp_g2.rds
 hp_g2.rds
 *.py
