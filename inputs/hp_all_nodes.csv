@@ -1,0 +1,479 @@
+name,house,book_chapter,book
+Harry Potter,Gryffindor,101,1
+Hermione Granger,Gryffindor,106,1
+Albus Dumbledore,Gryffindor,101,1
+Draco Malfoy,Slytherin,105,1
+Fred Weasley,Gryffindor,106,1
+Ginevra Weasley,Gryffindor,106,1
+Cho Chang,Ravenclaw,313,3
+Dolores Umbridge,Slytherin,508,5
+Ronald Weasley,Gryffindor,106,1
+Godric Gryffindor,Gryffindor,209,2
+George Weasley,Gryffindor,106,1
+Dobby,None,201,2
+Cedric Diggory,Hufflepuff,309,3
+Alastor Moody,None,411,4
+Dudley Dursley,None,101,1
+Gregory Goyle,Slytherin,106,1
+Cornelius Fudge,None,105,1
+Argus Filch,None,107,1
+Molly Weasley,Gryffindor,106,1
+Gilderoy Lockhart,Ravenclaw,203,2
+Neville Longbottom,Gryffindor,106,1
+Bartemius Crouch Senior,Slytherin,405,4
+Severus Snape,Slytherin,107,1
+Petunia Dursley,None,101,1
+Minerva McGonagall,Gryffindor,101,1
+Aberforth Dumbledore,Gryffindor,424,4
+Dean Thomas,Gryffindor,107,1
+Fleur Delacour,None,416,4
+Remus Lupin,Gryffindor,305,3
+Percy Weasley,Gryffindor,106,1
+Arthur Weasley,Gryffindor,106,1
+Griphook,None,105,1
+Buckbeak,None,306,3
+Bellatrix Lestrange,Slytherin,427,4
+Lavender Brown,Gryffindor,107,1
+Lily J. Potter,Gryffindor,101,1
+Luna Lovegood,Ravenclaw,510,5
+Peter Pettigrew,Slytherin,106,1
+Father Christmas,None,203,2
+Angelina Johnson,Gryffindor,111,1
+Kreacher,None,504,5
+Garrick Ollivander,None,105,1
+Nymphadora Tonks,Hufflepuff,503,5
+Sirius Black,Gryffindor,101,1
+Fang,None,108,1
+Bathilda Bagshot,None,105,1
+Ariana Dumbledore,None,702,7
+Cormac McLaggen,Gryffindor,607,6
+Olympe Maxime,None,409,4
+Crookshanks,None,304,3
+Colin Creevey,None,206,2
+Horace Slughorn,Slytherin,604,6
+Fat Lady,None,107,1
+Borgin,None,204,2
+James Potter I,Gryffindor,101,1
+Fawkes,None,212,2
+Fenrir Greyback,None,602,6
+Filius Flitwick,Ravenclaw,108,1
+Quirinus Quirrell,Ravenclaw,105,1
+Rubeus Hagrid,Gryffindor,101,1
+Lucius Malfoy,Slytherin,105,1
+Charles Weasley,Gryffindor,106,1
+Arabella Figg,None,102,1
+Hedwig,None,105,1
+Ernest Macmillan,Hufflepuff,211,2
+Igor Karkaroff,None,415,4
+Grawp,None,530,5
+Rita Skeeter,Ravenclaw,410,4
+Amos Diggory,Hufflepuff,406,4
+Hepzibah Smith,None,620,6
+Oliver Wood,Gryffindor,109,1
+Eileen Prince,Slytherin,526,5
+Cassandra Trelawney,None,515,5
+Firenze,None,115,1
+Poppy Pomfrey,None,101,1
+Pigwidgeon,None,322,3
+Barry Ryan,None,408,4
+Myrtle Warren,Ravenclaw,208,2
+Blaise Zabini,Slytherin,107,1
+Mark Evans,None,501,5
+Morfin Gaunt,Slytherin,610,6
+Ludovic Bagman,Hufflepuff,405,4
+Merope Riddle,None,217,2
+Phineas Nigellus Black,Slytherin,504,5
+Mundungus Fletcher,Slytherin,203,2
+Errol,None,203,2
+Parvati Patil,Gryffindor,107,1
+Alicia Spinnet,Gryffindor,111,1
+Bob Ogden,None,610,6
+Corban Yaxley,None,602,6
+Aragog,None,213,2
+Penelope Clearwater,Ravenclaw,212,2
+Gellert Grindelwald,None,106,1
+Arcturus Black III,Slytherin,506,5
+Bane,None,115,1
+Mrs Norris,None,108,1
+Albus Potter,Gryffindor,737,7
+Salazar Slytherin,Slytherin,209,2
+Demelza Robins,Gryffindor,611,6
+Gringotts Head Goblin,None,105,1
+Nicolas Flamel,None,106,1
+Padma Patil,Ravenclaw,107,1
+Katie Bell,Gryffindor,111,1
+Dedalus Diggle,None,101,1
+Cuthbert Binns,None,108,1
+Elphias Doge,Gryffindor,503,5
+Cole,None,613,6
+Fluffy,None,109,1
+Peeves,None,107,1
+Nagini,None,401,4
+Bogrod,None,726,7
+Blast-Ended Skrewt,None,413,4
+Lee Jordan,Gryffindor,106,1
+Antonin Dolohov,Slytherin,430,4
+Harper,None,614,6
+Helga Hufflepuff,Hufflepuff,209,2
+Cadogan,None,306,3
+Kingsley Shacklebolt,Gryffindor,503,5
+Pansy Parkinson,Slytherin,107,1
+Michael Corner,Ravenclaw,516,5
+Bartemius Crouch Junior,Slytherin,412,4
+Bertha Jorkins,None,401,4
+Prime Minister,None,303,3
+Regulus Black,Slytherin,506,5
+Mykew Gregorovitch,None,418,4
+Beedle the Bard,None,707,7
+Hannah Abbott,Hufflepuff,107,1
+Pomona Sprout,Hufflepuff,108,1
+Caractacus Burke,Slytherin,613,6
+Herbert Chorley,None,601,6
+Aidan Lynch,None,408,4
+Rowena Ravenclaw,Ravenclaw,209,2
+Marcus Flint,Slytherin,111,1
+Jimmy Peakes,Gryffindor,611,6
+Amycus Carrow,Slytherin,602,6
+Muriel,None,614,6
+Chudley Cannons,None,203,2
+Albert Runcorn,None,712,7
+Karkus,None,520,5
+Marvolo Gaunt,Slytherin,610,6
+Tom Riddle,Slytherin,101,1
+Amy Benson,None,613,6
+Irma Pince,None,112,1
+Ivan Volkov,None,408,4
+Florean Fortescue,None,304,3
+Griselda Marchbanks,None,515,5
+Dirk Cresswell,None,604,6
+Hokey,None,620,6
+Anthony Goldstein,Ravenclaw,510,5
+Roger Davies,Ravenclaw,313,3
+Seamus Finnigan,Gryffindor,107,1
+Sybill Trelawney,None,306,3
+Armando Dippet,None,213,2
+Sorting Hat,None,107,1
+Avery (Marauder-era),Slytherin,427,4
+Augustus Rookwood,Slytherin,430,4
+Helena Ravenclaw,Ravenclaw,109,1
+Lucian Bole,Slytherin,315,3
+Betty Braithwaite,None,702,7
+Bilius,Gryffindor,306,3
+Alecto Carrow,Slytherin,602,6
+Bradley,None,530,5
+Gabrielle Delacour,None,426,4
+Hugo Granger-Weasley,None,737,7
+Mary Cattermole,None,712,7
+Rolanda Hooch,None,107,1
+Bloody Baron,Slytherin,107,1
+Doris Crockford,None,105,1
+John Dawlish,None,527,5
+Ignotus Peverell,None,716,7
+Algie Longbottom,None,107,1
+Reginald Cattermole,None,712,7
+Arnold Peasegood,None,407,4
+Mungo Bonham,None,408,4
+Eldred Worple,None,615,6
+Moran,None,408,4
+Marietta Edgecombe,Ravenclaw,516,5
+Graham Montague,Slytherin,315,3
+Ronan,None,115,1
+Amelia Bones,Hufflepuff,507,5
+Perkins,None,203,2
+Cassius Warrington,Slytherin,315,3
+Damocles Belby,None,607,6
+Vernon Dursley,None,101,1
+Mullet,None,408,4
+Mulciber (Marauder-era),Slytherin,430,4
+Millicent Bulstrode,Slytherin,107,1
+Golpalott,None,618,6
+Merlin,None,104,1
+Mason,None,201,2
+Broderick Bode,None,407,4
+Rufus Scrimgeour,None,507,5
+Kendra Dumbledore,None,702,7
+Frank Bryce,None,401,4
+Alice Longbottom,Gryffindor,430,4
+Selwyn,Slytherin,704,7
+Ragnok,None,505,5
+Andrew Kirke,Gryffindor,521,5
+Bertie Bott,None,106,1
+Emmeline Vance,None,503,5
+Augustus Pye,None,522,5
+Hestia Jones,None,503,5
+Gwenog Jones,None,604,6
+Justin Finch-Fletchley,Hufflepuff,107,1
+James Potter II,Gryffindor,737,7
+Dennis Creevey,Gryffindor,412,4
+Edgar Bones,None,509,5
+Enid Smeek,None,718,7
+Eloise Midgen,None,413,4
+Euan Abercrombie,None,511,5
+Rosmerta,None,310,3
+Leanne,None,612,6
+Pyotr Vulchanov,None,408,4
+Dot,None,401,4
+William Weasley,Gryffindor,106,1
+Arnold,None,606,6
+Adrian Pucey,Slytherin,111,1
+Alexei Levski,None,408,4
+Andromeda Tonks,None,503,5
+Alfred Cattermole,None,713,7
+Celestina Warbeck,None,203,2
+Galatea Merrythought,None,617,6
+Ellie Cattermole,None,713,7
+Doris Purkiss,None,510,5
+Hermes,None,106,1
+Narcissa Malfoy,Slytherin,105,1
+Romilda Vane,Gryffindor,607,6
+Everard,None,522,5
+Pius Thicknesse,None,701,7
+Aurora Sinistra,None,211,2
+Barnabas Deverill,None,721,7
+Maisie Cattermole,None,713,7
+Mafalda Hopkirk,None,202,2
+Babbitty Rabbity,None,707,7
+Gornuk,None,715,7
+Dennis Bishop,None,613,6
+Hope Howell,None,318,3
+Arcus,None,721,7
+Barnabas the Barmy,None,518,5
+Billy Stubbs,None,613,6
+Keeper of the reptile house,None,102,1
+Harold Dingle,None,531,5
+Fat Friar,Hufflepuff,107,1
+Fabian Prewett,Gryffindor,509,5
+Apolline Delacour,None,431,4
+Evan Rosier,Slytherin,427,4
+Bandon Banshee,None,206,2
+Peregrine Derrick,None,315,3
+Cassandra Vablatsky,None,304,3
+Tobias Snape,Slytherin,526,5
+Ted,None,101,1
+Cadmus Peverell,None,721,7
+Violet,None,417,4
+Cadwallader,None,619,6
+Troy,None,408,4
+Jack Sloper,Gryffindor,521,5
+Baruffio,None,110,1
+Susan Bones,Hufflepuff,107,1
+Sturgis Podmore,None,503,5
+Oblansk,None,408,4
+Ali Bashir,None,407,4
+Piers Polkiss,None,102,1
+Rodolphus Lestrange,Slytherin,427,4
+Ambrosius Flume,None,310,3
+Clara Ivanova,None,408,4
+Rabastan Lestrange,Slytherin,430,4
+Cornelius Agrippa,None,106,1
+Alphard Black,Slytherin,506,5
+Roberts,None,407,4
+Dilys Derwent,None,522,5
+Antioch Peverell,None,721,7
+Hippocrates Smethwyck,None,522,5
+Emeric the Evil,None,108,1
+Bertie Higgs,None,607,6
+Mosag,None,215,2
+Bernie,None,713,7
+Godelot,None,721,7
+Lancelot (Healer),None,708,7
+Lisa Turpin,Ravenclaw,107,1
+Lev Zograf,None,408,4
+Lachlan the Lanky,None,513,5
+Jim McGuffin,None,101,1
+Mary Macdonald,Gryffindor,733,7
+Hector Dagworth-Granger,None,609,6
+Eric Munch,None,507,5
+Elfric the Eager,None,116,1
+Quigley,None,408,4
+Elladora Black,Slytherin,506,5
+Puddifoot,None,525,5
+Dragomir Gorgovitch,None,707,7
+Fergus,None,617,6
+Chambers,None,531,5
+Dennis,None,103,1
+Theodore Nott,Slytherin,107,1
+Dai Llewellyn,None,522,5
+Snatchers,None,719,7
+Ripper,None,302,3
+Dorcas Meadowes,Gryffindor,509,5
+Adalbert Waffling,None,105,1
+Connolly,None,408,4
+Blood-Sucking Bugbear,None,211,2
+Fridwulfa,None,423,4
+Bletchley,Slytherin,713,7
+Boris the Bewildered,None,423,4
+Geoffrey Hooper,None,513,5
+Odo,None,622,6
+Rosier,Slytherin,620,6
+Ladislaw Zamojski,None,519,5
+Abraxas Malfoy,Slytherin,609,6
+Laura Madley,None,412,4
+Leprechaun,None,408,4
+Libatius Borage,None,609,6
+Rosalind Bungs,None,630,6
+Mr Tibbles,None,102,1
+Vincent Crabbe,Slytherin,106,1
+Tufty,None,102,1
+Travers,Slytherin,430,4
+Tiberius Ogden,None,515,5
+Terry Boot,Gryffindor,107,1
+Snowy,None,102,1
+Mr Paws,None,102,1
+Kenneth Towler,None,512,5
+Kevin Whitby,None,412,4
+Scabior,Slytherin,723,7
+Ogg,None,431,4
+Magorian,None,530,5
+Malcolm,None,103,1
+Malcolm Baddock,None,412,4
+Mandy Brocklehurst,Hufflepuff,107,1
+Marcus Belby,Ravenclaw,607,6
+Alberic Grunnion,None,106,1
+Miriam Strout,None,523,5
+Martin Miggs,None,203,2
+Miles Bletchley,Slytherin,111,1
+Millicent Bagnold,None,505,5
+Payne,None,407,4
+Ragnuk,None,725,7
+Ritchie Coote,None,611,6
+Miranda Goshawk,None,105,1
+Lily Moon,None,107,1
+Livius,None,721,7
+Newton Scamander,None,105,1
+Ptolemy,None,106,1
+Proudfoot,None,608,6
+Jugson,Slytherin,535,5
+Charity Burbage,None,701,7
+Fawcett,None,211,2
+Eric Whalley,None,613,6
+Enid (disambiguation),None,107,1
+Ernest Prang,None,303,3
+Bowman Wright,None,716,7
+Bozo,None,204,2
+Fubster,None,302,3
+Boa constrictor at the zoo,None,102,1
+Gawain Robards,None,616,6
+Bodrod the Bearded,None,431,4
+Bones family,None,104,1
+Gamp,None,715,7
+Caradoc Dearborn,None,509,5
+Frank Longbottom,Gryffindor,430,4
+Florence,None,430,4
+Bungy,None,501,5
+Emeric Switch,None,105,1
+Dexter Fortescue,None,522,5
+Derek,None,311,3
+Demetrius Prod,None,208,2
+Cuthbert Mockridge,None,407,4
+Daphne Greengrass,Slytherin,531,5
+Ciceron Harkiss,None,604,6
+Circe,None,106,1
+Eddie Carmichael,None,531,5
+Elfrida Cragg,None,522,5
+Eleanor Branstone,None,412,4
+Egbert the Egregious,None,721,7
+Cliodna,None,106,1
+Hengist of Woodcroft,None,106,1
+Hereward,None,721,7
+Hassan Mostafa,None,408,4
+Augusta Longbottom,Hufflepuff,106,1
+Arkie Philpott,None,606,6
+Arsenius Jigger,None,105,1
+Archie Aymslowe,None,407,4
+Angus Fleet,None,205,2
+Ivor Dillonsby,None,702,7
+Apollyon Pringle,None,431,4
+Araminta Meliflua Black,Slytherin,506,5
+Benjy Fenwick,None,509,5
+Gladys Gudgeon,None,207,2
+Binky,None,308,3
+Bertram Aubrey,None,624,6
+Gideon Prewett,Gryffindor,509,5
+Gibbon,None,629,6
+Barnabas Cuffe,None,604,6
+Graham Pritchard,None,412,4
+Gordon,None,103,1
+Golgomath,None,520,5
+Basil,None,407,4
+Gregory the Smarmy,None,109,1
+Viktor Krum,None,405,4
+Winky,None,408,4
+Xenophilius Lovegood,Ravenclaw,510,5
+Zacharias Smith,Hufflepuff,516,5
+Stanley Shunpike,None,303,3
+Tofty,None,531,5
+Will,None,505,5
+Olive Hornby,None,216,2
+Trevor,None,106,1
+Wendelin the Weird,None,301,3
+Walden Macnair,Slytherin,316,3
+Rose Granger-Weasley,Gryffindor,737,7
+Wagga Wagga Werewolf,None,210,2
+Wilbert Slinkhard,None,509,5
+Septima Vector,Ravenclaw,312,3
+Vasily Dimitrov,None,408,4
+Victoire Weasley,Gryffindor,737,7
+Vaisey,None,614,6
+Tom Riddle Senior,Slytherin,217,2
+Williamson,None,536,5
+Willy Widdershins,None,522,5
+Wilkie Twycross,None,618,6
+Veronica Smethley,None,207,2
+Sanguini,None,615,6
+Stubby Boardman,None,510,5
+Summerby,None,526,5
+Patrick Delaney-Podmore,None,208,2
+Pierre Bonaccord,None,531,5
+Loxias,None,721,7
+Wilkes,Slytherin,427,4
+Percival Dumbledore,Gryffindor,702,7
+Saul Croaker,None,407,4
+Stewart Ackerley,None,412,4
+Unicorn,None,115,1
+Urquhart,None,614,6
+Terence Higgs,Slytherin,111,1
+Silvanus Kettleburn,None,305,3
+Ogden,None,206,2
+Melinda Bobbin,None,611,6
+Skower,None,209,2
+Stebbins (Potter-era),Slytherin,423,4
+Thorfinn Rowle,Slytherin,628,6
+Wilfred the Wistful,None,514,5
+Orion Black,Slytherin,506,5
+Owner of the Railview Hotel,None,103,1
+Tenebrus,None,521,5
+Vicky Frobisher,None,513,5
+Summers,None,416,4
+Rupert Brookstanton,None,630,6
+Rose Zeller,None,511,5
+Martha (disambiguation),None,613,6
+Savage,None,608,6
+Warty Harris,None,505,5
+Patricia Stimpson,None,512,5
+Orla Quirke,Ravenclaw,412,4
+Wilhelmina Grubbly-Plank,Hufflepuff,424,4
+Marlene McKinnon,Gryffindor,509,5
+Sally-Anne Perks,Gryffindor,107,1
+Humphrey Belcher,None,610,6
+Quentin Trimble,None,105,1
+Perenelle Flamel,None,113,1
+Yvonne,None,102,1
+Otto Bagman,None,405,4
+Uric the Oddball,None,108,1
+Norberta,None,114,1
+Urg the Unclean,None,431,4
+Mary Dorkins,None,501,5
+Phyllida Spore,None,105,1
+Owen Cauldwell,Hufflepuff,412,4
+Z. Nettles,None,208,2
+Gilbert Wimple,None,407,4
+Vindictus Viridian,None,105,1
+Morag MacDougal,None,107,1
+Marjorie Dursley,None,102,1
+Prentice,None,502,5
+Hetty Bayliss,None,205,2
+Janus Thickey,None,523,5
+Natalie McDonald,None,412,4
+Joey Jenkins,Slytherin,422,4
+Marsh,None,303,3

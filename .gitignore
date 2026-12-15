@@ -1,0 +1,19 @@
+__pycache__
+lib/
+hp_network_files/
+quarto_dashboard_files/
+quarto_html_files/
+
+.Rhistory
+
+csv_to_json.py
+characters (1).csv
+*.html
+harry_potter_network.R
+harry_potter_network.ipynb
+*.json
+hp_g2.rds
+hp_g2.rds
+*.py
+*.RData
+*.qmd

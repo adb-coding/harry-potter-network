@@ -1,0 +1,1169 @@
+"character_id","canonical_name","alias","alias_type","verification_status","source"
+"HP001","Harry Potter","Harry Potter","canonical",NA,NA
+"HP002","Hermione Granger","Hermione Granger","canonical",NA,NA
+"HP003","Albus Dumbledore","Albus Dumbledore","canonical",NA,NA
+"HP004","Draco Malfoy","Draco Malfoy","canonical",NA,NA
+"HP005","Fred Weasley","Fred Weasley","canonical",NA,NA
+"HP006","Ginevra Weasley","Ginevra Weasley","canonical",NA,NA
+"HP007","Cho Chang","Cho Chang","canonical",NA,NA
+"HP008","Dolores Umbridge","Dolores Umbridge","canonical",NA,NA
+"HP009","Ronald Weasley","Ronald Weasley","canonical",NA,NA
+"HP010","Godric Gryffindor","Godric Gryffindor","canonical",NA,NA
+"HP011","George Weasley","George Weasley","canonical",NA,NA
+"HP012","Dobby","Dobby","canonical",NA,NA
+"HP013","Cedric Diggory","Cedric Diggory","canonical",NA,NA
+"HP014","Alastor Moody","Alastor Moody","canonical",NA,NA
+"HP015","Dudley Dursley","Dudley Dursley","canonical",NA,NA
+"HP016","Gregory Goyle","Gregory Goyle","canonical",NA,NA
+"HP017","Cornelius Fudge","Cornelius Fudge","canonical",NA,NA
+"HP018","Argus Filch","Argus Filch","canonical",NA,NA
+"HP019","Molly Weasley","Molly Weasley","canonical",NA,NA
+"HP020","Gilderoy Lockhart","Gilderoy Lockhart","canonical",NA,NA
+"HP021","Neville Longbottom","Neville Longbottom","canonical",NA,NA
+"HP022","Bartemius Crouch Senior","Bartemius Crouch Senior","canonical",NA,NA
+"HP023","Severus Snape","Severus Snape","canonical",NA,NA
+"HP024","Petunia Dursley","Petunia Dursley","canonical",NA,NA
+"HP025","Minerva McGonagall","Minerva McGonagall","canonical",NA,NA
+"HP026","Aberforth Dumbledore","Aberforth Dumbledore","canonical",NA,NA
+"HP027","Dean Thomas","Dean Thomas","canonical",NA,NA
+"HP028","Fleur Delacour","Fleur Delacour","canonical",NA,NA
+"HP029","Remus Lupin","Remus Lupin","canonical",NA,NA
+"HP030","Percy Weasley","Percy Weasley","canonical",NA,NA
+"HP031","Arthur Weasley","Arthur Weasley","canonical",NA,NA
+"HP032","Griphook","Griphook","canonical",NA,NA
+"HP033","Buckbeak","Buckbeak","canonical",NA,NA
+"HP034","Bellatrix Lestrange","Bellatrix Lestrange","canonical",NA,NA
+"HP035","Lavender Brown","Lavender Brown","canonical",NA,NA
+"HP036","Lily J. Potter","Lily J. Potter","canonical",NA,NA
+"HP037","Luna Lovegood","Luna Lovegood","canonical",NA,NA
+"HP038","Peter Pettigrew","Peter Pettigrew","canonical",NA,NA
+"HP039","Father Christmas","Father Christmas","canonical",NA,NA
+"HP040","Angelina Johnson","Angelina Johnson","canonical",NA,NA
+"HP041","Kreacher","Kreacher","canonical",NA,NA
+"HP042","Garrick Ollivander","Garrick Ollivander","canonical",NA,NA
+"HP043","Nymphadora Tonks","Nymphadora Tonks","canonical",NA,NA
+"HP044","Sirius Black","Sirius Black","canonical",NA,NA
+"HP045","Fang","Fang","canonical",NA,NA
+"HP046","Bathilda Bagshot","Bathilda Bagshot","canonical",NA,NA
+"HP047","Ariana Dumbledore","Ariana Dumbledore","canonical",NA,NA
+"HP048","Cormac McLaggen","Cormac McLaggen","canonical",NA,NA
+"HP049","Olympe Maxime","Olympe Maxime","canonical",NA,NA
+"HP050","Crookshanks","Crookshanks","canonical",NA,NA
+"HP051","Colin Creevey","Colin Creevey","canonical",NA,NA
+"HP052","Horace Slughorn","Horace Slughorn","canonical",NA,NA
+"HP053","Fat Lady","Fat Lady","canonical",NA,NA
+"HP054","Borgin","Borgin","canonical",NA,NA
+"HP055","James Potter I","James Potter I","canonical",NA,NA
+"HP056","Fawkes","Fawkes","canonical",NA,NA
+"HP057","Fenrir Greyback","Fenrir Greyback","canonical",NA,NA
+"HP058","Filius Flitwick","Filius Flitwick","canonical",NA,NA
+"HP059","Quirinus Quirrell","Quirinus Quirrell","canonical",NA,NA
+"HP060","Rubeus Hagrid","Rubeus Hagrid","canonical",NA,NA
+"HP061","Lucius Malfoy","Lucius Malfoy","canonical",NA,NA
+"HP062","Charles Weasley","Charles Weasley","canonical",NA,NA
+"HP063","Arabella Figg","Arabella Figg","canonical",NA,NA
+"HP064","Hedwig","Hedwig","canonical",NA,NA
+"HP065","Ernest Macmillan","Ernest Macmillan","canonical",NA,NA
+"HP066","Igor Karkaroff","Igor Karkaroff","canonical",NA,NA
+"HP067","Grawp","Grawp","canonical",NA,NA
+"HP068","Rita Skeeter","Rita Skeeter","canonical",NA,NA
+"HP069","Amos Diggory","Amos Diggory","canonical",NA,NA
+"HP070","Hepzibah Smith","Hepzibah Smith","canonical",NA,NA
+"HP071","Oliver Wood","Oliver Wood","canonical",NA,NA
+"HP072","Eileen Prince","Eileen Prince","canonical",NA,NA
+"HP073","Cassandra Trelawney","Cassandra Trelawney","canonical",NA,NA
+"HP074","Firenze","Firenze","canonical",NA,NA
+"HP075","Poppy Pomfrey","Poppy Pomfrey","canonical",NA,NA
+"HP076","Pigwidgeon","Pigwidgeon","canonical",NA,NA
+"HP077","Barry Ryan","Barry Ryan","canonical",NA,NA
+"HP078","Myrtle Warren","Myrtle Warren","canonical",NA,NA
+"HP079","Blaise Zabini","Blaise Zabini","canonical",NA,NA
+"HP080","Mark Evans","Mark Evans","canonical",NA,NA
+"HP081","Morfin Gaunt","Morfin Gaunt","canonical",NA,NA
+"HP082","Ludovic Bagman","Ludovic Bagman","canonical",NA,NA
+"HP083","Merope Riddle","Merope Riddle","canonical",NA,NA
+"HP084","Phineas Nigellus Black","Phineas Nigellus Black","canonical",NA,NA
+"HP085","Mundungus Fletcher","Mundungus Fletcher","canonical",NA,NA
+"HP086","Errol","Errol","canonical",NA,NA
+"HP087","Parvati Patil","Parvati Patil","canonical",NA,NA
+"HP088","Alicia Spinnet","Alicia Spinnet","canonical",NA,NA
+"HP089","Bob Ogden","Bob Ogden","canonical",NA,NA
+"HP090","Corban Yaxley","Corban Yaxley","canonical",NA,NA
+"HP091","Aragog","Aragog","canonical",NA,NA
+"HP092","Penelope Clearwater","Penelope Clearwater","canonical",NA,NA
+"HP093","Gellert Grindelwald","Gellert Grindelwald","canonical",NA,NA
+"HP094","Arcturus Black III","Arcturus Black III","canonical",NA,NA
+"HP095","Bane","Bane","canonical",NA,NA
+"HP096","Mrs Norris","Mrs Norris","canonical",NA,NA
+"HP097","Albus Potter","Albus Potter","canonical",NA,NA
+"HP098","Salazar Slytherin","Salazar Slytherin","canonical",NA,NA
+"HP099","Demelza Robins","Demelza Robins","canonical",NA,NA
+"HP100","Gringotts Head Goblin","Gringotts Head Goblin","canonical",NA,NA
+"HP101","Nicolas Flamel","Nicolas Flamel","canonical",NA,NA
+"HP102","Padma Patil","Padma Patil","canonical",NA,NA
+"HP103","Katie Bell","Katie Bell","canonical",NA,NA
+"HP104","Dedalus Diggle","Dedalus Diggle","canonical",NA,NA
+"HP105","Cuthbert Binns","Cuthbert Binns","canonical",NA,NA
+"HP106","Elphias Doge","Elphias Doge","canonical",NA,NA
+"HP107","Cole","Cole","canonical",NA,NA
+"HP108","Fluffy","Fluffy","canonical",NA,NA
+"HP109","Peeves","Peeves","canonical",NA,NA
+"HP110","Nagini","Nagini","canonical",NA,NA
+"HP111","Bogrod","Bogrod","canonical",NA,NA
+"HP112","Blast-Ended Skrewt","Blast-Ended Skrewt","canonical",NA,NA
+"HP113","Lee Jordan","Lee Jordan","canonical",NA,NA
+"HP114","Antonin Dolohov","Antonin Dolohov","canonical",NA,NA
+"HP115","Harper","Harper","canonical",NA,NA
+"HP116","Helga Hufflepuff","Helga Hufflepuff","canonical",NA,NA
+"HP117","Cadogan","Cadogan","canonical",NA,NA
+"HP118","Kingsley Shacklebolt","Kingsley Shacklebolt","canonical",NA,NA
+"HP119","Pansy Parkinson","Pansy Parkinson","canonical",NA,NA
+"HP120","Michael Corner","Michael Corner","canonical",NA,NA
+"HP121","Bartemius Crouch Junior","Bartemius Crouch Junior","canonical",NA,NA
+"HP122","Bertha Jorkins","Bertha Jorkins","canonical",NA,NA
+"HP123","Prime Minister","Prime Minister","canonical",NA,NA
+"HP124","Regulus Black","Regulus Black","canonical",NA,NA
+"HP125","Mykew Gregorovitch","Mykew Gregorovitch","canonical",NA,NA
+"HP126","Beedle the Bard","Beedle the Bard","canonical",NA,NA
+"HP127","Hannah Abbott","Hannah Abbott","canonical",NA,NA
+"HP128","Pomona Sprout","Pomona Sprout","canonical",NA,NA
+"HP129","Caractacus Burke","Caractacus Burke","canonical",NA,NA
+"HP130","Herbert Chorley","Herbert Chorley","canonical",NA,NA
+"HP131","Aidan Lynch","Aidan Lynch","canonical",NA,NA
+"HP132","Rowena Ravenclaw","Rowena Ravenclaw","canonical",NA,NA
+"HP133","Marcus Flint","Marcus Flint","canonical",NA,NA
+"HP134","Jimmy Peakes","Jimmy Peakes","canonical",NA,NA
+"HP135","Amycus Carrow","Amycus Carrow","canonical",NA,NA
+"HP136","Muriel","Muriel","canonical",NA,NA
+"HP137","Chudley Cannons","Chudley Cannons","canonical",NA,NA
+"HP138","Albert Runcorn","Albert Runcorn","canonical",NA,NA
+"HP139","Karkus","Karkus","canonical",NA,NA
+"HP140","Marvolo Gaunt","Marvolo Gaunt","canonical",NA,NA
+"HP141","Tom Riddle","Tom Riddle","canonical",NA,NA
+"HP142","Amy Benson","Amy Benson","canonical",NA,NA
+"HP143","Irma Pince","Irma Pince","canonical",NA,NA
+"HP144","Ivan Volkov","Ivan Volkov","canonical",NA,NA
+"HP145","Florean Fortescue","Florean Fortescue","canonical",NA,NA
+"HP146","Griselda Marchbanks","Griselda Marchbanks","canonical",NA,NA
+"HP147","Dirk Cresswell","Dirk Cresswell","canonical",NA,NA
+"HP148","Hokey","Hokey","canonical",NA,NA
+"HP149","Anthony Goldstein","Anthony Goldstein","canonical",NA,NA
+"HP150","Roger Davies","Roger Davies","canonical",NA,NA
+"HP151","Seamus Finnigan","Seamus Finnigan","canonical",NA,NA
+"HP152","Sybill Trelawney","Sybill Trelawney","canonical",NA,NA
+"HP153","Armando Dippet","Armando Dippet","canonical",NA,NA
+"HP154","Sorting Hat","Sorting Hat","canonical",NA,NA
+"HP155","Avery (Marauder-era)","Avery (Marauder-era)","canonical",NA,NA
+"HP156","Augustus Rookwood","Augustus Rookwood","canonical",NA,NA
+"HP157","Helena Ravenclaw","Helena Ravenclaw","canonical",NA,NA
+"HP158","Lucian Bole","Lucian Bole","canonical",NA,NA
+"HP159","Betty Braithwaite","Betty Braithwaite","canonical",NA,NA
+"HP160","Bilius","Bilius","canonical",NA,NA
+"HP161","Alecto Carrow","Alecto Carrow","canonical",NA,NA
+"HP162","Bradley","Bradley","canonical",NA,NA
+"HP163","Gabrielle Delacour","Gabrielle Delacour","canonical",NA,NA
+"HP164","Hugo Granger-Weasley","Hugo Granger-Weasley","canonical",NA,NA
+"HP165","Mary Cattermole","Mary Cattermole","canonical",NA,NA
+"HP166","Rolanda Hooch","Rolanda Hooch","canonical",NA,NA
+"HP167","Bloody Baron","Bloody Baron","canonical",NA,NA
+"HP168","Doris Crockford","Doris Crockford","canonical",NA,NA
+"HP169","John Dawlish","John Dawlish","canonical",NA,NA
+"HP170","Ignotus Peverell","Ignotus Peverell","canonical",NA,NA
+"HP171","Algie Longbottom","Algie Longbottom","canonical",NA,NA
+"HP172","Reginald Cattermole","Reginald Cattermole","canonical",NA,NA
+"HP173","Arnold Peasegood","Arnold Peasegood","canonical",NA,NA
+"HP174","Mungo Bonham","Mungo Bonham","canonical",NA,NA
+"HP175","Eldred Worple","Eldred Worple","canonical",NA,NA
+"HP176","Moran","Moran","canonical",NA,NA
+"HP177","Marietta Edgecombe","Marietta Edgecombe","canonical",NA,NA
+"HP178","Graham Montague","Graham Montague","canonical",NA,NA
+"HP179","Ronan","Ronan","canonical",NA,NA
+"HP180","Amelia Bones","Amelia Bones","canonical",NA,NA
+"HP181","Perkins","Perkins","canonical",NA,NA
+"HP182","Cassius Warrington","Cassius Warrington","canonical",NA,NA
+"HP183","Damocles Belby","Damocles Belby","canonical",NA,NA
+"HP184","Vernon Dursley","Vernon Dursley","canonical",NA,NA
+"HP185","Mullet","Mullet","canonical",NA,NA
+"HP186","Mulciber (Marauder-era)","Mulciber (Marauder-era)","canonical",NA,NA
+"HP187","Millicent Bulstrode","Millicent Bulstrode","canonical",NA,NA
+"HP188","Golpalott","Golpalott","canonical",NA,NA
+"HP189","Merlin","Merlin","canonical",NA,NA
+"HP190","Mason","Mason","canonical",NA,NA
+"HP191","Broderick Bode","Broderick Bode","canonical",NA,NA
+"HP192","Rufus Scrimgeour","Rufus Scrimgeour","canonical",NA,NA
+"HP193","Kendra Dumbledore","Kendra Dumbledore","canonical",NA,NA
+"HP194","Frank Bryce","Frank Bryce","canonical",NA,NA
+"HP195","Alice Longbottom","Alice Longbottom","canonical",NA,NA
+"HP196","Selwyn","Selwyn","canonical",NA,NA
+"HP197","Ragnok","Ragnok","canonical",NA,NA
+"HP198","Andrew Kirke","Andrew Kirke","canonical",NA,NA
+"HP199","Bertie Bott","Bertie Bott","canonical",NA,NA
+"HP200","Emmeline Vance","Emmeline Vance","canonical",NA,NA
+"HP201","Augustus Pye","Augustus Pye","canonical",NA,NA
+"HP202","Hestia Jones","Hestia Jones","canonical",NA,NA
+"HP203","Gwenog Jones","Gwenog Jones","canonical",NA,NA
+"HP204","Justin Finch-Fletchley","Justin Finch-Fletchley","canonical",NA,NA
+"HP205","James Potter II","James Potter II","canonical",NA,NA
+"HP206","Dennis Creevey","Dennis Creevey","canonical",NA,NA
+"HP207","Edgar Bones","Edgar Bones","canonical",NA,NA
+"HP208","Enid Smeek","Enid Smeek","canonical",NA,NA
+"HP209","Eloise Midgen","Eloise Midgen","canonical",NA,NA
+"HP210","Euan Abercrombie","Euan Abercrombie","canonical",NA,NA
+"HP211","Rosmerta","Rosmerta","canonical",NA,NA
+"HP212","Leanne","Leanne","canonical",NA,NA
+"HP213","Pyotr Vulchanov","Pyotr Vulchanov","canonical",NA,NA
+"HP214","Dot","Dot","canonical",NA,NA
+"HP215","William Weasley","William Weasley","canonical",NA,NA
+"HP216","Arnold","Arnold","canonical",NA,NA
+"HP217","Adrian Pucey","Adrian Pucey","canonical",NA,NA
+"HP218","Alexei Levski","Alexei Levski","canonical",NA,NA
+"HP219","Andromeda Tonks","Andromeda Tonks","canonical",NA,NA
+"HP220","Alfred Cattermole","Alfred Cattermole","canonical",NA,NA
+"HP221","Celestina Warbeck","Celestina Warbeck","canonical",NA,NA
+"HP222","Galatea Merrythought","Galatea Merrythought","canonical",NA,NA
+"HP223","Ellie Cattermole","Ellie Cattermole","canonical",NA,NA
+"HP224","Doris Purkiss","Doris Purkiss","canonical",NA,NA
+"HP225","Hermes","Hermes","canonical",NA,NA
+"HP226","Narcissa Malfoy","Narcissa Malfoy","canonical",NA,NA
+"HP227","Romilda Vane","Romilda Vane","canonical",NA,NA
+"HP228","Everard","Everard","canonical",NA,NA
+"HP229","Pius Thicknesse","Pius Thicknesse","canonical",NA,NA
+"HP230","Aurora Sinistra","Aurora Sinistra","canonical",NA,NA
+"HP231","Barnabas Deverill","Barnabas Deverill","canonical",NA,NA
+"HP232","Maisie Cattermole","Maisie Cattermole","canonical",NA,NA
+"HP233","Mafalda Hopkirk","Mafalda Hopkirk","canonical",NA,NA
+"HP234","Babbitty Rabbity","Babbitty Rabbity","canonical",NA,NA
+"HP235","Gornuk","Gornuk","canonical",NA,NA
+"HP236","Dennis Bishop","Dennis Bishop","canonical",NA,NA
+"HP237","Hope Howell","Hope Howell","canonical",NA,NA
+"HP238","Arcus","Arcus","canonical",NA,NA
+"HP239","Barnabas the Barmy","Barnabas the Barmy","canonical",NA,NA
+"HP240","Billy Stubbs","Billy Stubbs","canonical",NA,NA
+"HP241","Keeper of the reptile house","Keeper of the reptile house","canonical",NA,NA
+"HP242","Harold Dingle","Harold Dingle","canonical",NA,NA
+"HP243","Fat Friar","Fat Friar","canonical",NA,NA
+"HP244","Fabian Prewett","Fabian Prewett","canonical",NA,NA
+"HP245","Apolline Delacour","Apolline Delacour","canonical",NA,NA
+"HP246","Evan Rosier","Evan Rosier","canonical",NA,NA
+"HP247","Bandon Banshee","Bandon Banshee","canonical",NA,NA
+"HP248","Peregrine Derrick","Peregrine Derrick","canonical",NA,NA
+"HP249","Cassandra Vablatsky","Cassandra Vablatsky","canonical",NA,NA
+"HP250","Tobias Snape","Tobias Snape","canonical",NA,NA
+"HP251","Ted","Ted","canonical",NA,NA
+"HP252","Cadmus Peverell","Cadmus Peverell","canonical",NA,NA
+"HP253","Violet","Violet","canonical",NA,NA
+"HP254","Cadwallader","Cadwallader","canonical",NA,NA
+"HP255","Troy","Troy","canonical",NA,NA
+"HP256","Jack Sloper","Jack Sloper","canonical",NA,NA
+"HP257","Baruffio","Baruffio","canonical",NA,NA
+"HP258","Susan Bones","Susan Bones","canonical",NA,NA
+"HP259","Sturgis Podmore","Sturgis Podmore","canonical",NA,NA
+"HP260","Oblansk","Oblansk","canonical",NA,NA
+"HP261","Ali Bashir","Ali Bashir","canonical",NA,NA
+"HP262","Piers Polkiss","Piers Polkiss","canonical",NA,NA
+"HP263","Rodolphus Lestrange","Rodolphus Lestrange","canonical",NA,NA
+"HP264","Ambrosius Flume","Ambrosius Flume","canonical",NA,NA
+"HP265","Clara Ivanova","Clara Ivanova","canonical",NA,NA
+"HP266","Rabastan Lestrange","Rabastan Lestrange","canonical",NA,NA
+"HP267","Cornelius Agrippa","Cornelius Agrippa","canonical",NA,NA
+"HP268","Alphard Black","Alphard Black","canonical",NA,NA
+"HP269","Roberts","Roberts","canonical",NA,NA
+"HP270","Dilys Derwent","Dilys Derwent","canonical",NA,NA
+"HP271","Antioch Peverell","Antioch Peverell","canonical",NA,NA
+"HP272","Hippocrates Smethwyck","Hippocrates Smethwyck","canonical",NA,NA
+"HP273","Emeric the Evil","Emeric the Evil","canonical",NA,NA
+"HP274","Bertie Higgs","Bertie Higgs","canonical",NA,NA
+"HP275","Mosag","Mosag","canonical",NA,NA
+"HP276","Bernie","Bernie","canonical",NA,NA
+"HP277","Godelot","Godelot","canonical",NA,NA
+"HP278","Lancelot (Healer)","Lancelot (Healer)","canonical",NA,NA
+"HP279","Lisa Turpin","Lisa Turpin","canonical",NA,NA
+"HP280","Lev Zograf","Lev Zograf","canonical",NA,NA
+"HP281","Lachlan the Lanky","Lachlan the Lanky","canonical",NA,NA
+"HP282","Jim McGuffin","Jim McGuffin","canonical",NA,NA
+"HP283","Mary Macdonald","Mary Macdonald","canonical",NA,NA
+"HP284","Hector Dagworth-Granger","Hector Dagworth-Granger","canonical",NA,NA
+"HP285","Eric Munch","Eric Munch","canonical",NA,NA
+"HP286","Elfric the Eager","Elfric the Eager","canonical",NA,NA
+"HP287","Quigley","Quigley","canonical",NA,NA
+"HP288","Elladora Black","Elladora Black","canonical",NA,NA
+"HP289","Puddifoot","Puddifoot","canonical",NA,NA
+"HP290","Dragomir Gorgovitch","Dragomir Gorgovitch","canonical",NA,NA
+"HP291","Fergus","Fergus","canonical",NA,NA
+"HP292","Chambers","Chambers","canonical",NA,NA
+"HP293","Dennis","Dennis","canonical",NA,NA
+"HP294","Theodore Nott","Theodore Nott","canonical",NA,NA
+"HP295","Dai Llewellyn","Dai Llewellyn","canonical",NA,NA
+"HP296","Snatchers","Snatchers","canonical",NA,NA
+"HP297","Ripper","Ripper","canonical",NA,NA
+"HP298","Dorcas Meadowes","Dorcas Meadowes","canonical",NA,NA
+"HP299","Adalbert Waffling","Adalbert Waffling","canonical",NA,NA
+"HP300","Connolly","Connolly","canonical",NA,NA
+"HP301","Blood-Sucking Bugbear","Blood-Sucking Bugbear","canonical",NA,NA
+"HP302","Fridwulfa","Fridwulfa","canonical",NA,NA
+"HP303","Bletchley","Bletchley","canonical",NA,NA
+"HP304","Boris the Bewildered","Boris the Bewildered","canonical",NA,NA
+"HP305","Geoffrey Hooper","Geoffrey Hooper","canonical",NA,NA
+"HP306","Odo","Odo","canonical",NA,NA
+"HP307","Rosier","Rosier","canonical",NA,NA
+"HP308","Ladislaw Zamojski","Ladislaw Zamojski","canonical",NA,NA
+"HP309","Abraxas Malfoy","Abraxas Malfoy","canonical",NA,NA
+"HP310","Laura Madley","Laura Madley","canonical",NA,NA
+"HP311","Leprechaun","Leprechaun","canonical",NA,NA
+"HP312","Libatius Borage","Libatius Borage","canonical",NA,NA
+"HP313","Rosalind Bungs","Rosalind Bungs","canonical",NA,NA
+"HP314","Mr Tibbles","Mr Tibbles","canonical",NA,NA
+"HP315","Vincent Crabbe","Vincent Crabbe","canonical",NA,NA
+"HP316","Tufty","Tufty","canonical",NA,NA
+"HP317","Travers","Travers","canonical",NA,NA
+"HP318","Tiberius Ogden","Tiberius Ogden","canonical",NA,NA
+"HP319","Terry Boot","Terry Boot","canonical",NA,NA
+"HP320","Snowy","Snowy","canonical",NA,NA
+"HP321","Mr Paws","Mr Paws","canonical",NA,NA
+"HP322","Kenneth Towler","Kenneth Towler","canonical",NA,NA
+"HP323","Kevin Whitby","Kevin Whitby","canonical",NA,NA
+"HP324","Scabior","Scabior","canonical",NA,NA
+"HP325","Ogg","Ogg","canonical",NA,NA
+"HP326","Magorian","Magorian","canonical",NA,NA
+"HP327","Malcolm","Malcolm","canonical",NA,NA
+"HP328","Malcolm Baddock","Malcolm Baddock","canonical",NA,NA
+"HP329","Mandy Brocklehurst","Mandy Brocklehurst","canonical",NA,NA
+"HP330","Marcus Belby","Marcus Belby","canonical",NA,NA
+"HP331","Alberic Grunnion","Alberic Grunnion","canonical",NA,NA
+"HP332","Miriam Strout","Miriam Strout","canonical",NA,NA
+"HP333","Martin Miggs","Martin Miggs","canonical",NA,NA
+"HP334","Miles Bletchley","Miles Bletchley","canonical",NA,NA
+"HP335","Millicent Bagnold","Millicent Bagnold","canonical",NA,NA
+"HP336","Payne","Payne","canonical",NA,NA
+"HP337","Ragnuk","Ragnuk","canonical",NA,NA
+"HP338","Ritchie Coote","Ritchie Coote","canonical",NA,NA
+"HP339","Miranda Goshawk","Miranda Goshawk","canonical",NA,NA
+"HP340","Lily Moon","Lily Moon","canonical",NA,NA
+"HP341","Livius","Livius","canonical",NA,NA
+"HP342","Newton Scamander","Newton Scamander","canonical",NA,NA
+"HP343","Ptolemy","Ptolemy","canonical",NA,NA
+"HP344","Proudfoot","Proudfoot","canonical",NA,NA
+"HP345","Jugson","Jugson","canonical",NA,NA
+"HP346","Charity Burbage","Charity Burbage","canonical",NA,NA
+"HP347","Fawcett","Fawcett","canonical",NA,NA
+"HP348","Eric Whalley","Eric Whalley","canonical",NA,NA
+"HP349","Enid (disambiguation)","Enid (disambiguation)","canonical",NA,NA
+"HP350","Ernest Prang","Ernest Prang","canonical",NA,NA
+"HP351","Bowman Wright","Bowman Wright","canonical",NA,NA
+"HP352","Bozo","Bozo","canonical",NA,NA
+"HP353","Fubster","Fubster","canonical",NA,NA
+"HP354","Boa constrictor at the zoo","Boa constrictor at the zoo","canonical",NA,NA
+"HP355","Gawain Robards","Gawain Robards","canonical",NA,NA
+"HP356","Bodrod the Bearded","Bodrod the Bearded","canonical",NA,NA
+"HP357","Bones family","Bones family","canonical",NA,NA
+"HP358","Gamp","Gamp","canonical",NA,NA
+"HP359","Caradoc Dearborn","Caradoc Dearborn","canonical",NA,NA
+"HP360","Frank Longbottom","Frank Longbottom","canonical",NA,NA
+"HP361","Florence","Florence","canonical",NA,NA
+"HP362","Bungy","Bungy","canonical",NA,NA
+"HP363","Emeric Switch","Emeric Switch","canonical",NA,NA
+"HP364","Dexter Fortescue","Dexter Fortescue","canonical",NA,NA
+"HP365","Derek","Derek","canonical",NA,NA
+"HP366","Demetrius Prod","Demetrius Prod","canonical",NA,NA
+"HP367","Cuthbert Mockridge","Cuthbert Mockridge","canonical",NA,NA
+"HP368","Daphne Greengrass","Daphne Greengrass","canonical",NA,NA
+"HP369","Ciceron Harkiss","Ciceron Harkiss","canonical",NA,NA
+"HP370","Circe","Circe","canonical",NA,NA
+"HP371","Eddie Carmichael","Eddie Carmichael","canonical",NA,NA
+"HP372","Elfrida Cragg","Elfrida Cragg","canonical",NA,NA
+"HP373","Eleanor Branstone","Eleanor Branstone","canonical",NA,NA
+"HP374","Egbert the Egregious","Egbert the Egregious","canonical",NA,NA
+"HP375","Cliodna","Cliodna","canonical",NA,NA
+"HP376","Hengist of Woodcroft","Hengist of Woodcroft","canonical",NA,NA
+"HP377","Hereward","Hereward","canonical",NA,NA
+"HP378","Hassan Mostafa","Hassan Mostafa","canonical",NA,NA
+"HP379","Augusta Longbottom","Augusta Longbottom","canonical",NA,NA
+"HP380","Arkie Philpott","Arkie Philpott","canonical",NA,NA
+"HP381","Arsenius Jigger","Arsenius Jigger","canonical",NA,NA
+"HP382","Archie Aymslowe","Archie Aymslowe","canonical",NA,NA
+"HP383","Angus Fleet","Angus Fleet","canonical",NA,NA
+"HP384","Ivor Dillonsby","Ivor Dillonsby","canonical",NA,NA
+"HP385","Apollyon Pringle","Apollyon Pringle","canonical",NA,NA
+"HP386","Araminta Meliflua Black","Araminta Meliflua Black","canonical",NA,NA
+"HP387","Benjy Fenwick","Benjy Fenwick","canonical",NA,NA
+"HP388","Gladys Gudgeon","Gladys Gudgeon","canonical",NA,NA
+"HP389","Binky","Binky","canonical",NA,NA
+"HP390","Bertram Aubrey","Bertram Aubrey","canonical",NA,NA
+"HP391","Gideon Prewett","Gideon Prewett","canonical",NA,NA
+"HP392","Gibbon","Gibbon","canonical",NA,NA
+"HP393","Barnabas Cuffe","Barnabas Cuffe","canonical",NA,NA
+"HP394","Graham Pritchard","Graham Pritchard","canonical",NA,NA
+"HP395","Gordon","Gordon","canonical",NA,NA
+"HP396","Golgomath","Golgomath","canonical",NA,NA
+"HP397","Basil","Basil","canonical",NA,NA
+"HP398","Gregory the Smarmy","Gregory the Smarmy","canonical",NA,NA
+"HP399","Viktor Krum","Viktor Krum","canonical",NA,NA
+"HP400","Winky","Winky","canonical",NA,NA
+"HP401","Xenophilius Lovegood","Xenophilius Lovegood","canonical",NA,NA
+"HP402","Zacharias Smith","Zacharias Smith","canonical",NA,NA
+"HP403","Stanley Shunpike","Stanley Shunpike","canonical",NA,NA
+"HP404","Tofty","Tofty","canonical",NA,NA
+"HP405","Will","Will","canonical",NA,NA
+"HP406","Olive Hornby","Olive Hornby","canonical",NA,NA
+"HP407","Trevor","Trevor","canonical",NA,NA
+"HP408","Wendelin the Weird","Wendelin the Weird","canonical",NA,NA
+"HP409","Walden Macnair","Walden Macnair","canonical",NA,NA
+"HP410","Rose Granger-Weasley","Rose Granger-Weasley","canonical",NA,NA
+"HP411","Wagga Wagga Werewolf","Wagga Wagga Werewolf","canonical",NA,NA
+"HP412","Wilbert Slinkhard","Wilbert Slinkhard","canonical",NA,NA
+"HP413","Septima Vector","Septima Vector","canonical",NA,NA
+"HP414","Vasily Dimitrov","Vasily Dimitrov","canonical",NA,NA
+"HP415","Victoire Weasley","Victoire Weasley","canonical",NA,NA
+"HP416","Vaisey","Vaisey","canonical",NA,NA
+"HP417","Tom Riddle Senior","Tom Riddle Senior","canonical",NA,NA
+"HP418","Williamson","Williamson","canonical",NA,NA
+"HP419","Willy Widdershins","Willy Widdershins","canonical",NA,NA
+"HP420","Wilkie Twycross","Wilkie Twycross","canonical",NA,NA
+"HP421","Veronica Smethley","Veronica Smethley","canonical",NA,NA
+"HP422","Sanguini","Sanguini","canonical",NA,NA
+"HP423","Stubby Boardman","Stubby Boardman","canonical",NA,NA
+"HP424","Summerby","Summerby","canonical",NA,NA
+"HP425","Patrick Delaney-Podmore","Patrick Delaney-Podmore","canonical",NA,NA
+"HP426","Pierre Bonaccord","Pierre Bonaccord","canonical",NA,NA
+"HP427","Loxias","Loxias","canonical",NA,NA
+"HP428","Wilkes","Wilkes","canonical",NA,NA
+"HP429","Percival Dumbledore","Percival Dumbledore","canonical",NA,NA
+"HP430","Saul Croaker","Saul Croaker","canonical",NA,NA
+"HP431","Stewart Ackerley","Stewart Ackerley","canonical",NA,NA
+"HP432","Unicorn","Unicorn","canonical",NA,NA
+"HP433","Urquhart","Urquhart","canonical",NA,NA
+"HP434","Terence Higgs","Terence Higgs","canonical",NA,NA
+"HP435","Silvanus Kettleburn","Silvanus Kettleburn","canonical",NA,NA
+"HP436","Ogden","Ogden","canonical",NA,NA
+"HP437","Melinda Bobbin","Melinda Bobbin","canonical",NA,NA
+"HP438","Skower","Skower","canonical",NA,NA
+"HP439","Stebbins (Potter-era)","Stebbins (Potter-era)","canonical",NA,NA
+"HP440","Thorfinn Rowle","Thorfinn Rowle","canonical",NA,NA
+"HP441","Wilfred the Wistful","Wilfred the Wistful","canonical",NA,NA
+"HP442","Orion Black","Orion Black","canonical",NA,NA
+"HP443","Owner of the Railview Hotel","Owner of the Railview Hotel","canonical",NA,NA
+"HP444","Tenebrus","Tenebrus","canonical",NA,NA
+"HP445","Vicky Frobisher","Vicky Frobisher","canonical",NA,NA
+"HP446","Summers","Summers","canonical",NA,NA
+"HP447","Rupert Brookstanton","Rupert Brookstanton","canonical",NA,NA
+"HP448","Rose Zeller","Rose Zeller","canonical",NA,NA
+"HP449","Martha (disambiguation)","Martha (disambiguation)","canonical",NA,NA
+"HP450","Savage","Savage","canonical",NA,NA
+"HP451","Warty Harris","Warty Harris","canonical",NA,NA
+"HP452","Patricia Stimpson","Patricia Stimpson","canonical",NA,NA
+"HP453","Orla Quirke","Orla Quirke","canonical",NA,NA
+"HP454","Wilhelmina Grubbly-Plank","Wilhelmina Grubbly-Plank","canonical",NA,NA
+"HP455","Marlene McKinnon","Marlene McKinnon","canonical",NA,NA
+"HP456","Sally-Anne Perks","Sally-Anne Perks","canonical",NA,NA
+"HP457","Humphrey Belcher","Humphrey Belcher","canonical",NA,NA
+"HP458","Quentin Trimble","Quentin Trimble","canonical",NA,NA
+"HP459","Perenelle Flamel","Perenelle Flamel","canonical",NA,NA
+"HP460","Yvonne","Yvonne","canonical",NA,NA
+"HP461","Otto Bagman","Otto Bagman","canonical",NA,NA
+"HP462","Uric the Oddball","Uric the Oddball","canonical",NA,NA
+"HP463","Norberta","Norberta","canonical",NA,NA
+"HP464","Urg the Unclean","Urg the Unclean","canonical",NA,NA
+"HP465","Mary Dorkins","Mary Dorkins","canonical",NA,NA
+"HP466","Phyllida Spore","Phyllida Spore","canonical",NA,NA
+"HP467","Owen Cauldwell","Owen Cauldwell","canonical",NA,NA
+"HP468","Z. Nettles","Z. Nettles","canonical",NA,NA
+"HP469","Gilbert Wimple","Gilbert Wimple","canonical",NA,NA
+"HP470","Vindictus Viridian","Vindictus Viridian","canonical",NA,NA
+"HP471","Morag MacDougal","Morag MacDougal","canonical",NA,NA
+"HP472","Marjorie Dursley","Marjorie Dursley","canonical",NA,NA
+"HP473","Prentice","Prentice","canonical",NA,NA
+"HP474","Hetty Bayliss","Hetty Bayliss","canonical",NA,NA
+"HP475","Janus Thickey","Janus Thickey","canonical",NA,NA
+"HP476","Natalie McDonald","Natalie McDonald","canonical",NA,NA
+"HP477","Joey Jenkins","Joey Jenkins","canonical",NA,NA
+"HP478","Marsh","Marsh","canonical",NA,NA
+"HP001","Harry Potter","Harry","unique_name_component",NA,NA
+"HP002","Hermione Granger","Hermione","unique_name_component",NA,NA
+"HP002","Hermione Granger","Granger","unique_name_component",NA,NA
+"HP004","Draco Malfoy","Draco","unique_name_component",NA,NA
+"HP005","Fred Weasley","Fred","unique_name_component",NA,NA
+"HP006","Ginevra Weasley","Ginevra","unique_name_component",NA,NA
+"HP007","Cho Chang","Cho","unique_name_component",NA,NA
+"HP007","Cho Chang","Chang","unique_name_component",NA,NA
+"HP008","Dolores Umbridge","Dolores","unique_name_component",NA,NA
+"HP008","Dolores Umbridge","Umbridge","unique_name_component",NA,NA
+"HP009","Ronald Weasley","Ronald","unique_name_component",NA,NA
+"HP010","Godric Gryffindor","Godric","unique_name_component",NA,NA
+"HP010","Godric Gryffindor","Gryffindor","unique_name_component",NA,NA
+"HP011","George Weasley","George","unique_name_component",NA,NA
+"HP012","Dobby","Dobby","unique_name_component",NA,NA
+"HP013","Cedric Diggory","Cedric","unique_name_component",NA,NA
+"HP014","Alastor Moody","Alastor","unique_name_component",NA,NA
+"HP014","Alastor Moody","Moody","unique_name_component",NA,NA
+"HP015","Dudley Dursley","Dudley","unique_name_component",NA,NA
+"HP016","Gregory Goyle","Goyle","unique_name_component",NA,NA
+"HP017","Cornelius Fudge","Fudge","unique_name_component",NA,NA
+"HP018","Argus Filch","Argus","unique_name_component",NA,NA
+"HP018","Argus Filch","Filch","unique_name_component",NA,NA
+"HP019","Molly Weasley","Molly","unique_name_component",NA,NA
+"HP020","Gilderoy Lockhart","Gilderoy","unique_name_component",NA,NA
+"HP020","Gilderoy Lockhart","Lockhart","unique_name_component",NA,NA
+"HP021","Neville Longbottom","Neville","unique_name_component",NA,NA
+"HP023","Severus Snape","Severus","unique_name_component",NA,NA
+"HP024","Petunia Dursley","Petunia","unique_name_component",NA,NA
+"HP025","Minerva McGonagall","Minerva","unique_name_component",NA,NA
+"HP025","Minerva McGonagall","McGonagall","unique_name_component",NA,NA
+"HP026","Aberforth Dumbledore","Aberforth","unique_name_component",NA,NA
+"HP027","Dean Thomas","Dean","unique_name_component",NA,NA
+"HP027","Dean Thomas","Thomas","unique_name_component",NA,NA
+"HP028","Fleur Delacour","Fleur","unique_name_component",NA,NA
+"HP029","Remus Lupin","Remus","unique_name_component",NA,NA
+"HP029","Remus Lupin","Lupin","unique_name_component",NA,NA
+"HP030","Percy Weasley","Percy","unique_name_component",NA,NA
+"HP031","Arthur Weasley","Arthur","unique_name_component",NA,NA
+"HP032","Griphook","Griphook","unique_name_component",NA,NA
+"HP033","Buckbeak","Buckbeak","unique_name_component",NA,NA
+"HP034","Bellatrix Lestrange","Bellatrix","unique_name_component",NA,NA
+"HP035","Lavender Brown","Lavender","unique_name_component",NA,NA
+"HP035","Lavender Brown","Brown","unique_name_component",NA,NA
+"HP037","Luna Lovegood","Luna","unique_name_component",NA,NA
+"HP038","Peter Pettigrew","Peter","unique_name_component",NA,NA
+"HP038","Peter Pettigrew","Pettigrew","unique_name_component",NA,NA
+"HP039","Father Christmas","Father","unique_name_component",NA,NA
+"HP039","Father Christmas","Christmas","unique_name_component",NA,NA
+"HP040","Angelina Johnson","Angelina","unique_name_component",NA,NA
+"HP040","Angelina Johnson","Johnson","unique_name_component",NA,NA
+"HP041","Kreacher","Kreacher","unique_name_component",NA,NA
+"HP042","Garrick Ollivander","Garrick","unique_name_component",NA,NA
+"HP042","Garrick Ollivander","Ollivander","unique_name_component",NA,NA
+"HP043","Nymphadora Tonks","Nymphadora","unique_name_component",NA,NA
+"HP044","Sirius Black","Sirius","unique_name_component",NA,NA
+"HP045","Fang","Fang","unique_name_component",NA,NA
+"HP046","Bathilda Bagshot","Bathilda","unique_name_component",NA,NA
+"HP046","Bathilda Bagshot","Bagshot","unique_name_component",NA,NA
+"HP047","Ariana Dumbledore","Ariana","unique_name_component",NA,NA
+"HP048","Cormac McLaggen","Cormac","unique_name_component",NA,NA
+"HP048","Cormac McLaggen","McLaggen","unique_name_component",NA,NA
+"HP049","Olympe Maxime","Olympe","unique_name_component",NA,NA
+"HP049","Olympe Maxime","Maxime","unique_name_component",NA,NA
+"HP050","Crookshanks","Crookshanks","unique_name_component",NA,NA
+"HP051","Colin Creevey","Colin","unique_name_component",NA,NA
+"HP052","Horace Slughorn","Horace","unique_name_component",NA,NA
+"HP052","Horace Slughorn","Slughorn","unique_name_component",NA,NA
+"HP053","Fat Lady","Lady","unique_name_component",NA,NA
+"HP054","Borgin","Borgin","unique_name_component",NA,NA
+"HP056","Fawkes","Fawkes","unique_name_component",NA,NA
+"HP057","Fenrir Greyback","Fenrir","unique_name_component",NA,NA
+"HP057","Fenrir Greyback","Greyback","unique_name_component",NA,NA
+"HP058","Filius Flitwick","Filius","unique_name_component",NA,NA
+"HP058","Filius Flitwick","Flitwick","unique_name_component",NA,NA
+"HP059","Quirinus Quirrell","Quirinus","unique_name_component",NA,NA
+"HP059","Quirinus Quirrell","Quirrell","unique_name_component",NA,NA
+"HP060","Rubeus Hagrid","Rubeus","unique_name_component",NA,NA
+"HP060","Rubeus Hagrid","Hagrid","unique_name_component",NA,NA
+"HP061","Lucius Malfoy","Lucius","unique_name_component",NA,NA
+"HP062","Charles Weasley","Charles","unique_name_component",NA,NA
+"HP063","Arabella Figg","Arabella","unique_name_component",NA,NA
+"HP063","Arabella Figg","Figg","unique_name_component",NA,NA
+"HP064","Hedwig","Hedwig","unique_name_component",NA,NA
+"HP065","Ernest Macmillan","Macmillan","unique_name_component",NA,NA
+"HP066","Igor Karkaroff","Igor","unique_name_component",NA,NA
+"HP066","Igor Karkaroff","Karkaroff","unique_name_component",NA,NA
+"HP067","Grawp","Grawp","unique_name_component",NA,NA
+"HP068","Rita Skeeter","Rita","unique_name_component",NA,NA
+"HP068","Rita Skeeter","Skeeter","unique_name_component",NA,NA
+"HP069","Amos Diggory","Amos","unique_name_component",NA,NA
+"HP070","Hepzibah Smith","Hepzibah","unique_name_component",NA,NA
+"HP071","Oliver Wood","Oliver","unique_name_component",NA,NA
+"HP071","Oliver Wood","Wood","unique_name_component",NA,NA
+"HP072","Eileen Prince","Eileen","unique_name_component",NA,NA
+"HP072","Eileen Prince","Prince","unique_name_component",NA,NA
+"HP074","Firenze","Firenze","unique_name_component",NA,NA
+"HP075","Poppy Pomfrey","Poppy","unique_name_component",NA,NA
+"HP075","Poppy Pomfrey","Pomfrey","unique_name_component",NA,NA
+"HP076","Pigwidgeon","Pigwidgeon","unique_name_component",NA,NA
+"HP077","Barry Ryan","Barry","unique_name_component",NA,NA
+"HP077","Barry Ryan","Ryan","unique_name_component",NA,NA
+"HP078","Myrtle Warren","Myrtle","unique_name_component",NA,NA
+"HP078","Myrtle Warren","Warren","unique_name_component",NA,NA
+"HP079","Blaise Zabini","Blaise","unique_name_component",NA,NA
+"HP079","Blaise Zabini","Zabini","unique_name_component",NA,NA
+"HP080","Mark Evans","Mark","unique_name_component",NA,NA
+"HP080","Mark Evans","Evans","unique_name_component",NA,NA
+"HP081","Morfin Gaunt","Morfin","unique_name_component",NA,NA
+"HP082","Ludovic Bagman","Ludovic","unique_name_component",NA,NA
+"HP083","Merope Riddle","Merope","unique_name_component",NA,NA
+"HP084","Phineas Nigellus Black","Phineas","unique_name_component",NA,NA
+"HP084","Phineas Nigellus Black","Nigellus","unique_name_component",NA,NA
+"HP085","Mundungus Fletcher","Mundungus","unique_name_component",NA,NA
+"HP085","Mundungus Fletcher","Fletcher","unique_name_component",NA,NA
+"HP086","Errol","Errol","unique_name_component",NA,NA
+"HP087","Parvati Patil","Parvati","unique_name_component",NA,NA
+"HP088","Alicia Spinnet","Alicia","unique_name_component",NA,NA
+"HP088","Alicia Spinnet","Spinnet","unique_name_component",NA,NA
+"HP089","Bob Ogden","Bob","unique_name_component",NA,NA
+"HP090","Corban Yaxley","Corban","unique_name_component",NA,NA
+"HP090","Corban Yaxley","Yaxley","unique_name_component",NA,NA
+"HP091","Aragog","Aragog","unique_name_component",NA,NA
+"HP092","Penelope Clearwater","Penelope","unique_name_component",NA,NA
+"HP092","Penelope Clearwater","Clearwater","unique_name_component",NA,NA
+"HP093","Gellert Grindelwald","Gellert","unique_name_component",NA,NA
+"HP093","Gellert Grindelwald","Grindelwald","unique_name_component",NA,NA
+"HP094","Arcturus Black III","Arcturus","unique_name_component",NA,NA
+"HP094","Arcturus Black III","III","unique_name_component",NA,NA
+"HP095","Bane","Bane","unique_name_component",NA,NA
+"HP096","Mrs Norris","Mrs","unique_name_component",NA,NA
+"HP096","Mrs Norris","Norris","unique_name_component",NA,NA
+"HP098","Salazar Slytherin","Salazar","unique_name_component",NA,NA
+"HP098","Salazar Slytherin","Slytherin","unique_name_component",NA,NA
+"HP099","Demelza Robins","Demelza","unique_name_component",NA,NA
+"HP099","Demelza Robins","Robins","unique_name_component",NA,NA
+"HP100","Gringotts Head Goblin","Gringotts","unique_name_component",NA,NA
+"HP100","Gringotts Head Goblin","Head","unique_name_component",NA,NA
+"HP100","Gringotts Head Goblin","Goblin","unique_name_component",NA,NA
+"HP101","Nicolas Flamel","Nicolas","unique_name_component",NA,NA
+"HP102","Padma Patil","Padma","unique_name_component",NA,NA
+"HP103","Katie Bell","Katie","unique_name_component",NA,NA
+"HP103","Katie Bell","Bell","unique_name_component",NA,NA
+"HP104","Dedalus Diggle","Dedalus","unique_name_component",NA,NA
+"HP104","Dedalus Diggle","Diggle","unique_name_component",NA,NA
+"HP105","Cuthbert Binns","Binns","unique_name_component",NA,NA
+"HP106","Elphias Doge","Elphias","unique_name_component",NA,NA
+"HP106","Elphias Doge","Doge","unique_name_component",NA,NA
+"HP107","Cole","Cole","unique_name_component",NA,NA
+"HP108","Fluffy","Fluffy","unique_name_component",NA,NA
+"HP109","Peeves","Peeves","unique_name_component",NA,NA
+"HP110","Nagini","Nagini","unique_name_component",NA,NA
+"HP111","Bogrod","Bogrod","unique_name_component",NA,NA
+"HP112","Blast-Ended Skrewt","Blast-Ended","unique_name_component",NA,NA
+"HP112","Blast-Ended Skrewt","Skrewt","unique_name_component",NA,NA
+"HP113","Lee Jordan","Lee","unique_name_component",NA,NA
+"HP113","Lee Jordan","Jordan","unique_name_component",NA,NA
+"HP114","Antonin Dolohov","Antonin","unique_name_component",NA,NA
+"HP114","Antonin Dolohov","Dolohov","unique_name_component",NA,NA
+"HP115","Harper","Harper","unique_name_component",NA,NA
+"HP116","Helga Hufflepuff","Helga","unique_name_component",NA,NA
+"HP116","Helga Hufflepuff","Hufflepuff","unique_name_component",NA,NA
+"HP117","Cadogan","Cadogan","unique_name_component",NA,NA
+"HP118","Kingsley Shacklebolt","Kingsley","unique_name_component",NA,NA
+"HP118","Kingsley Shacklebolt","Shacklebolt","unique_name_component",NA,NA
+"HP119","Pansy Parkinson","Pansy","unique_name_component",NA,NA
+"HP119","Pansy Parkinson","Parkinson","unique_name_component",NA,NA
+"HP120","Michael Corner","Michael","unique_name_component",NA,NA
+"HP120","Michael Corner","Corner","unique_name_component",NA,NA
+"HP121","Bartemius Crouch Junior","Junior","unique_name_component",NA,NA
+"HP122","Bertha Jorkins","Bertha","unique_name_component",NA,NA
+"HP122","Bertha Jorkins","Jorkins","unique_name_component",NA,NA
+"HP123","Prime Minister","Prime","unique_name_component",NA,NA
+"HP123","Prime Minister","Minister","unique_name_component",NA,NA
+"HP124","Regulus Black","Regulus","unique_name_component",NA,NA
+"HP125","Mykew Gregorovitch","Mykew","unique_name_component",NA,NA
+"HP125","Mykew Gregorovitch","Gregorovitch","unique_name_component",NA,NA
+"HP126","Beedle the Bard","Beedle","unique_name_component",NA,NA
+"HP126","Beedle the Bard","Bard","unique_name_component",NA,NA
+"HP127","Hannah Abbott","Hannah","unique_name_component",NA,NA
+"HP127","Hannah Abbott","Abbott","unique_name_component",NA,NA
+"HP128","Pomona Sprout","Pomona","unique_name_component",NA,NA
+"HP128","Pomona Sprout","Sprout","unique_name_component",NA,NA
+"HP129","Caractacus Burke","Caractacus","unique_name_component",NA,NA
+"HP129","Caractacus Burke","Burke","unique_name_component",NA,NA
+"HP130","Herbert Chorley","Herbert","unique_name_component",NA,NA
+"HP130","Herbert Chorley","Chorley","unique_name_component",NA,NA
+"HP131","Aidan Lynch","Aidan","unique_name_component",NA,NA
+"HP131","Aidan Lynch","Lynch","unique_name_component",NA,NA
+"HP132","Rowena Ravenclaw","Rowena","unique_name_component",NA,NA
+"HP133","Marcus Flint","Flint","unique_name_component",NA,NA
+"HP134","Jimmy Peakes","Jimmy","unique_name_component",NA,NA
+"HP134","Jimmy Peakes","Peakes","unique_name_component",NA,NA
+"HP135","Amycus Carrow","Amycus","unique_name_component",NA,NA
+"HP136","Muriel","Muriel","unique_name_component",NA,NA
+"HP137","Chudley Cannons","Chudley","unique_name_component",NA,NA
+"HP137","Chudley Cannons","Cannons","unique_name_component",NA,NA
+"HP138","Albert Runcorn","Albert","unique_name_component",NA,NA
+"HP138","Albert Runcorn","Runcorn","unique_name_component",NA,NA
+"HP139","Karkus","Karkus","unique_name_component",NA,NA
+"HP140","Marvolo Gaunt","Marvolo","unique_name_component",NA,NA
+"HP142","Amy Benson","Amy","unique_name_component",NA,NA
+"HP142","Amy Benson","Benson","unique_name_component",NA,NA
+"HP143","Irma Pince","Irma","unique_name_component",NA,NA
+"HP143","Irma Pince","Pince","unique_name_component",NA,NA
+"HP144","Ivan Volkov","Ivan","unique_name_component",NA,NA
+"HP144","Ivan Volkov","Volkov","unique_name_component",NA,NA
+"HP145","Florean Fortescue","Florean","unique_name_component",NA,NA
+"HP146","Griselda Marchbanks","Griselda","unique_name_component",NA,NA
+"HP146","Griselda Marchbanks","Marchbanks","unique_name_component",NA,NA
+"HP147","Dirk Cresswell","Dirk","unique_name_component",NA,NA
+"HP147","Dirk Cresswell","Cresswell","unique_name_component",NA,NA
+"HP148","Hokey","Hokey","unique_name_component",NA,NA
+"HP149","Anthony Goldstein","Anthony","unique_name_component",NA,NA
+"HP149","Anthony Goldstein","Goldstein","unique_name_component",NA,NA
+"HP150","Roger Davies","Roger","unique_name_component",NA,NA
+"HP150","Roger Davies","Davies","unique_name_component",NA,NA
+"HP151","Seamus Finnigan","Seamus","unique_name_component",NA,NA
+"HP151","Seamus Finnigan","Finnigan","unique_name_component",NA,NA
+"HP152","Sybill Trelawney","Sybill","unique_name_component",NA,NA
+"HP153","Armando Dippet","Armando","unique_name_component",NA,NA
+"HP153","Armando Dippet","Dippet","unique_name_component",NA,NA
+"HP154","Sorting Hat","Sorting","unique_name_component",NA,NA
+"HP154","Sorting Hat","Hat","unique_name_component",NA,NA
+"HP155","Avery (Marauder-era)","Avery","unique_name_component",NA,NA
+"HP156","Augustus Rookwood","Rookwood","unique_name_component",NA,NA
+"HP157","Helena Ravenclaw","Helena","unique_name_component",NA,NA
+"HP158","Lucian Bole","Lucian","unique_name_component",NA,NA
+"HP158","Lucian Bole","Bole","unique_name_component",NA,NA
+"HP159","Betty Braithwaite","Betty","unique_name_component",NA,NA
+"HP159","Betty Braithwaite","Braithwaite","unique_name_component",NA,NA
+"HP160","Bilius","Bilius","unique_name_component",NA,NA
+"HP161","Alecto Carrow","Alecto","unique_name_component",NA,NA
+"HP162","Bradley","Bradley","unique_name_component",NA,NA
+"HP163","Gabrielle Delacour","Gabrielle","unique_name_component",NA,NA
+"HP164","Hugo Granger-Weasley","Hugo","unique_name_component",NA,NA
+"HP166","Rolanda Hooch","Rolanda","unique_name_component",NA,NA
+"HP166","Rolanda Hooch","Hooch","unique_name_component",NA,NA
+"HP167","Bloody Baron","Bloody","unique_name_component",NA,NA
+"HP167","Bloody Baron","Baron","unique_name_component",NA,NA
+"HP168","Doris Crockford","Crockford","unique_name_component",NA,NA
+"HP169","John Dawlish","John","unique_name_component",NA,NA
+"HP169","John Dawlish","Dawlish","unique_name_component",NA,NA
+"HP170","Ignotus Peverell","Ignotus","unique_name_component",NA,NA
+"HP171","Algie Longbottom","Algie","unique_name_component",NA,NA
+"HP172","Reginald Cattermole","Reginald","unique_name_component",NA,NA
+"HP173","Arnold Peasegood","Peasegood","unique_name_component",NA,NA
+"HP174","Mungo Bonham","Mungo","unique_name_component",NA,NA
+"HP174","Mungo Bonham","Bonham","unique_name_component",NA,NA
+"HP175","Eldred Worple","Eldred","unique_name_component",NA,NA
+"HP175","Eldred Worple","Worple","unique_name_component",NA,NA
+"HP176","Moran","Moran","unique_name_component",NA,NA
+"HP177","Marietta Edgecombe","Marietta","unique_name_component",NA,NA
+"HP177","Marietta Edgecombe","Edgecombe","unique_name_component",NA,NA
+"HP178","Graham Montague","Montague","unique_name_component",NA,NA
+"HP179","Ronan","Ronan","unique_name_component",NA,NA
+"HP180","Amelia Bones","Amelia","unique_name_component",NA,NA
+"HP181","Perkins","Perkins","unique_name_component",NA,NA
+"HP182","Cassius Warrington","Cassius","unique_name_component",NA,NA
+"HP182","Cassius Warrington","Warrington","unique_name_component",NA,NA
+"HP183","Damocles Belby","Damocles","unique_name_component",NA,NA
+"HP184","Vernon Dursley","Vernon","unique_name_component",NA,NA
+"HP185","Mullet","Mullet","unique_name_component",NA,NA
+"HP186","Mulciber (Marauder-era)","Mulciber","unique_name_component",NA,NA
+"HP187","Millicent Bulstrode","Bulstrode","unique_name_component",NA,NA
+"HP188","Golpalott","Golpalott","unique_name_component",NA,NA
+"HP189","Merlin","Merlin","unique_name_component",NA,NA
+"HP190","Mason","Mason","unique_name_component",NA,NA
+"HP191","Broderick Bode","Broderick","unique_name_component",NA,NA
+"HP191","Broderick Bode","Bode","unique_name_component",NA,NA
+"HP192","Rufus Scrimgeour","Rufus","unique_name_component",NA,NA
+"HP192","Rufus Scrimgeour","Scrimgeour","unique_name_component",NA,NA
+"HP193","Kendra Dumbledore","Kendra","unique_name_component",NA,NA
+"HP194","Frank Bryce","Bryce","unique_name_component",NA,NA
+"HP195","Alice Longbottom","Alice","unique_name_component",NA,NA
+"HP196","Selwyn","Selwyn","unique_name_component",NA,NA
+"HP197","Ragnok","Ragnok","unique_name_component",NA,NA
+"HP198","Andrew Kirke","Andrew","unique_name_component",NA,NA
+"HP198","Andrew Kirke","Kirke","unique_name_component",NA,NA
+"HP199","Bertie Bott","Bott","unique_name_component",NA,NA
+"HP200","Emmeline Vance","Emmeline","unique_name_component",NA,NA
+"HP200","Emmeline Vance","Vance","unique_name_component",NA,NA
+"HP201","Augustus Pye","Pye","unique_name_component",NA,NA
+"HP202","Hestia Jones","Hestia","unique_name_component",NA,NA
+"HP203","Gwenog Jones","Gwenog","unique_name_component",NA,NA
+"HP204","Justin Finch-Fletchley","Justin","unique_name_component",NA,NA
+"HP204","Justin Finch-Fletchley","Finch-Fletchley","unique_name_component",NA,NA
+"HP207","Edgar Bones","Edgar","unique_name_component",NA,NA
+"HP208","Enid Smeek","Smeek","unique_name_component",NA,NA
+"HP209","Eloise Midgen","Eloise","unique_name_component",NA,NA
+"HP209","Eloise Midgen","Midgen","unique_name_component",NA,NA
+"HP210","Euan Abercrombie","Euan","unique_name_component",NA,NA
+"HP210","Euan Abercrombie","Abercrombie","unique_name_component",NA,NA
+"HP211","Rosmerta","Rosmerta","unique_name_component",NA,NA
+"HP212","Leanne","Leanne","unique_name_component",NA,NA
+"HP213","Pyotr Vulchanov","Pyotr","unique_name_component",NA,NA
+"HP213","Pyotr Vulchanov","Vulchanov","unique_name_component",NA,NA
+"HP214","Dot","Dot","unique_name_component",NA,NA
+"HP215","William Weasley","William","unique_name_component",NA,NA
+"HP217","Adrian Pucey","Adrian","unique_name_component",NA,NA
+"HP217","Adrian Pucey","Pucey","unique_name_component",NA,NA
+"HP218","Alexei Levski","Alexei","unique_name_component",NA,NA
+"HP218","Alexei Levski","Levski","unique_name_component",NA,NA
+"HP219","Andromeda Tonks","Andromeda","unique_name_component",NA,NA
+"HP220","Alfred Cattermole","Alfred","unique_name_component",NA,NA
+"HP221","Celestina Warbeck","Celestina","unique_name_component",NA,NA
+"HP221","Celestina Warbeck","Warbeck","unique_name_component",NA,NA
+"HP222","Galatea Merrythought","Galatea","unique_name_component",NA,NA
+"HP222","Galatea Merrythought","Merrythought","unique_name_component",NA,NA
+"HP223","Ellie Cattermole","Ellie","unique_name_component",NA,NA
+"HP224","Doris Purkiss","Purkiss","unique_name_component",NA,NA
+"HP225","Hermes","Hermes","unique_name_component",NA,NA
+"HP226","Narcissa Malfoy","Narcissa","unique_name_component",NA,NA
+"HP227","Romilda Vane","Romilda","unique_name_component",NA,NA
+"HP227","Romilda Vane","Vane","unique_name_component",NA,NA
+"HP228","Everard","Everard","unique_name_component",NA,NA
+"HP229","Pius Thicknesse","Pius","unique_name_component",NA,NA
+"HP229","Pius Thicknesse","Thicknesse","unique_name_component",NA,NA
+"HP230","Aurora Sinistra","Aurora","unique_name_component",NA,NA
+"HP230","Aurora Sinistra","Sinistra","unique_name_component",NA,NA
+"HP231","Barnabas Deverill","Deverill","unique_name_component",NA,NA
+"HP232","Maisie Cattermole","Maisie","unique_name_component",NA,NA
+"HP233","Mafalda Hopkirk","Mafalda","unique_name_component",NA,NA
+"HP233","Mafalda Hopkirk","Hopkirk","unique_name_component",NA,NA
+"HP234","Babbitty Rabbity","Babbitty","unique_name_component",NA,NA
+"HP234","Babbitty Rabbity","Rabbity","unique_name_component",NA,NA
+"HP235","Gornuk","Gornuk","unique_name_component",NA,NA
+"HP236","Dennis Bishop","Bishop","unique_name_component",NA,NA
+"HP237","Hope Howell","Hope","unique_name_component",NA,NA
+"HP237","Hope Howell","Howell","unique_name_component",NA,NA
+"HP238","Arcus","Arcus","unique_name_component",NA,NA
+"HP239","Barnabas the Barmy","Barmy","unique_name_component",NA,NA
+"HP240","Billy Stubbs","Billy","unique_name_component",NA,NA
+"HP240","Billy Stubbs","Stubbs","unique_name_component",NA,NA
+"HP241","Keeper of the reptile house","Keeper","unique_name_component",NA,NA
+"HP241","Keeper of the reptile house","reptile","unique_name_component",NA,NA
+"HP241","Keeper of the reptile house","house","unique_name_component",NA,NA
+"HP242","Harold Dingle","Harold","unique_name_component",NA,NA
+"HP242","Harold Dingle","Dingle","unique_name_component",NA,NA
+"HP243","Fat Friar","Friar","unique_name_component",NA,NA
+"HP244","Fabian Prewett","Fabian","unique_name_component",NA,NA
+"HP245","Apolline Delacour","Apolline","unique_name_component",NA,NA
+"HP246","Evan Rosier","Evan","unique_name_component",NA,NA
+"HP247","Bandon Banshee","Bandon","unique_name_component",NA,NA
+"HP247","Bandon Banshee","Banshee","unique_name_component",NA,NA
+"HP248","Peregrine Derrick","Peregrine","unique_name_component",NA,NA
+"HP248","Peregrine Derrick","Derrick","unique_name_component",NA,NA
+"HP249","Cassandra Vablatsky","Vablatsky","unique_name_component",NA,NA
+"HP250","Tobias Snape","Tobias","unique_name_component",NA,NA
+"HP251","Ted","Ted","unique_name_component",NA,NA
+"HP252","Cadmus Peverell","Cadmus","unique_name_component",NA,NA
+"HP253","Violet","Violet","unique_name_component",NA,NA
+"HP254","Cadwallader","Cadwallader","unique_name_component",NA,NA
+"HP255","Troy","Troy","unique_name_component",NA,NA
+"HP256","Jack Sloper","Jack","unique_name_component",NA,NA
+"HP256","Jack Sloper","Sloper","unique_name_component",NA,NA
+"HP257","Baruffio","Baruffio","unique_name_component",NA,NA
+"HP258","Susan Bones","Susan","unique_name_component",NA,NA
+"HP259","Sturgis Podmore","Sturgis","unique_name_component",NA,NA
+"HP259","Sturgis Podmore","Podmore","unique_name_component",NA,NA
+"HP260","Oblansk","Oblansk","unique_name_component",NA,NA
+"HP261","Ali Bashir","Ali","unique_name_component",NA,NA
+"HP261","Ali Bashir","Bashir","unique_name_component",NA,NA
+"HP262","Piers Polkiss","Piers","unique_name_component",NA,NA
+"HP262","Piers Polkiss","Polkiss","unique_name_component",NA,NA
+"HP263","Rodolphus Lestrange","Rodolphus","unique_name_component",NA,NA
+"HP264","Ambrosius Flume","Ambrosius","unique_name_component",NA,NA
+"HP264","Ambrosius Flume","Flume","unique_name_component",NA,NA
+"HP265","Clara Ivanova","Clara","unique_name_component",NA,NA
+"HP265","Clara Ivanova","Ivanova","unique_name_component",NA,NA
+"HP266","Rabastan Lestrange","Rabastan","unique_name_component",NA,NA
+"HP267","Cornelius Agrippa","Agrippa","unique_name_component",NA,NA
+"HP268","Alphard Black","Alphard","unique_name_component",NA,NA
+"HP269","Roberts","Roberts","unique_name_component",NA,NA
+"HP270","Dilys Derwent","Dilys","unique_name_component",NA,NA
+"HP270","Dilys Derwent","Derwent","unique_name_component",NA,NA
+"HP271","Antioch Peverell","Antioch","unique_name_component",NA,NA
+"HP272","Hippocrates Smethwyck","Hippocrates","unique_name_component",NA,NA
+"HP272","Hippocrates Smethwyck","Smethwyck","unique_name_component",NA,NA
+"HP273","Emeric the Evil","Evil","unique_name_component",NA,NA
+"HP275","Mosag","Mosag","unique_name_component",NA,NA
+"HP276","Bernie","Bernie","unique_name_component",NA,NA
+"HP277","Godelot","Godelot","unique_name_component",NA,NA
+"HP278","Lancelot (Healer)","Lancelot","unique_name_component",NA,NA
+"HP278","Lancelot (Healer)","(Healer)","unique_name_component",NA,NA
+"HP279","Lisa Turpin","Lisa","unique_name_component",NA,NA
+"HP279","Lisa Turpin","Turpin","unique_name_component",NA,NA
+"HP280","Lev Zograf","Lev","unique_name_component",NA,NA
+"HP280","Lev Zograf","Zograf","unique_name_component",NA,NA
+"HP281","Lachlan the Lanky","Lachlan","unique_name_component",NA,NA
+"HP281","Lachlan the Lanky","Lanky","unique_name_component",NA,NA
+"HP282","Jim McGuffin","Jim","unique_name_component",NA,NA
+"HP282","Jim McGuffin","McGuffin","unique_name_component",NA,NA
+"HP283","Mary Macdonald","Macdonald","unique_name_component",NA,NA
+"HP284","Hector Dagworth-Granger","Hector","unique_name_component",NA,NA
+"HP284","Hector Dagworth-Granger","Dagworth-Granger","unique_name_component",NA,NA
+"HP285","Eric Munch","Munch","unique_name_component",NA,NA
+"HP286","Elfric the Eager","Elfric","unique_name_component",NA,NA
+"HP286","Elfric the Eager","Eager","unique_name_component",NA,NA
+"HP287","Quigley","Quigley","unique_name_component",NA,NA
+"HP288","Elladora Black","Elladora","unique_name_component",NA,NA
+"HP289","Puddifoot","Puddifoot","unique_name_component",NA,NA
+"HP290","Dragomir Gorgovitch","Dragomir","unique_name_component",NA,NA
+"HP290","Dragomir Gorgovitch","Gorgovitch","unique_name_component",NA,NA
+"HP291","Fergus","Fergus","unique_name_component",NA,NA
+"HP292","Chambers","Chambers","unique_name_component",NA,NA
+"HP294","Theodore Nott","Theodore","unique_name_component",NA,NA
+"HP294","Theodore Nott","Nott","unique_name_component",NA,NA
+"HP295","Dai Llewellyn","Dai","unique_name_component",NA,NA
+"HP295","Dai Llewellyn","Llewellyn","unique_name_component",NA,NA
+"HP296","Snatchers","Snatchers","unique_name_component",NA,NA
+"HP297","Ripper","Ripper","unique_name_component",NA,NA
+"HP298","Dorcas Meadowes","Dorcas","unique_name_component",NA,NA
+"HP298","Dorcas Meadowes","Meadowes","unique_name_component",NA,NA
+"HP299","Adalbert Waffling","Adalbert","unique_name_component",NA,NA
+"HP299","Adalbert Waffling","Waffling","unique_name_component",NA,NA
+"HP300","Connolly","Connolly","unique_name_component",NA,NA
+"HP301","Blood-Sucking Bugbear","Blood-Sucking","unique_name_component",NA,NA
+"HP301","Blood-Sucking Bugbear","Bugbear","unique_name_component",NA,NA
+"HP302","Fridwulfa","Fridwulfa","unique_name_component",NA,NA
+"HP304","Boris the Bewildered","Boris","unique_name_component",NA,NA
+"HP304","Boris the Bewildered","Bewildered","unique_name_component",NA,NA
+"HP305","Geoffrey Hooper","Geoffrey","unique_name_component",NA,NA
+"HP305","Geoffrey Hooper","Hooper","unique_name_component",NA,NA
+"HP306","Odo","Odo","unique_name_component",NA,NA
+"HP308","Ladislaw Zamojski","Ladislaw","unique_name_component",NA,NA
+"HP308","Ladislaw Zamojski","Zamojski","unique_name_component",NA,NA
+"HP309","Abraxas Malfoy","Abraxas","unique_name_component",NA,NA
+"HP310","Laura Madley","Laura","unique_name_component",NA,NA
+"HP310","Laura Madley","Madley","unique_name_component",NA,NA
+"HP311","Leprechaun","Leprechaun","unique_name_component",NA,NA
+"HP312","Libatius Borage","Libatius","unique_name_component",NA,NA
+"HP312","Libatius Borage","Borage","unique_name_component",NA,NA
+"HP313","Rosalind Bungs","Rosalind","unique_name_component",NA,NA
+"HP313","Rosalind Bungs","Bungs","unique_name_component",NA,NA
+"HP314","Mr Tibbles","Tibbles","unique_name_component",NA,NA
+"HP315","Vincent Crabbe","Vincent","unique_name_component",NA,NA
+"HP315","Vincent Crabbe","Crabbe","unique_name_component",NA,NA
+"HP316","Tufty","Tufty","unique_name_component",NA,NA
+"HP317","Travers","Travers","unique_name_component",NA,NA
+"HP318","Tiberius Ogden","Tiberius","unique_name_component",NA,NA
+"HP319","Terry Boot","Terry","unique_name_component",NA,NA
+"HP319","Terry Boot","Boot","unique_name_component",NA,NA
+"HP320","Snowy","Snowy","unique_name_component",NA,NA
+"HP321","Mr Paws","Paws","unique_name_component",NA,NA
+"HP322","Kenneth Towler","Kenneth","unique_name_component",NA,NA
+"HP322","Kenneth Towler","Towler","unique_name_component",NA,NA
+"HP323","Kevin Whitby","Kevin","unique_name_component",NA,NA
+"HP323","Kevin Whitby","Whitby","unique_name_component",NA,NA
+"HP324","Scabior","Scabior","unique_name_component",NA,NA
+"HP325","Ogg","Ogg","unique_name_component",NA,NA
+"HP326","Magorian","Magorian","unique_name_component",NA,NA
+"HP328","Malcolm Baddock","Baddock","unique_name_component",NA,NA
+"HP329","Mandy Brocklehurst","Mandy","unique_name_component",NA,NA
+"HP329","Mandy Brocklehurst","Brocklehurst","unique_name_component",NA,NA
+"HP331","Alberic Grunnion","Alberic","unique_name_component",NA,NA
+"HP331","Alberic Grunnion","Grunnion","unique_name_component",NA,NA
+"HP332","Miriam Strout","Miriam","unique_name_component",NA,NA
+"HP332","Miriam Strout","Strout","unique_name_component",NA,NA
+"HP333","Martin Miggs","Martin","unique_name_component",NA,NA
+"HP333","Martin Miggs","Miggs","unique_name_component",NA,NA
+"HP334","Miles Bletchley","Miles","unique_name_component",NA,NA
+"HP335","Millicent Bagnold","Bagnold","unique_name_component",NA,NA
+"HP336","Payne","Payne","unique_name_component",NA,NA
+"HP337","Ragnuk","Ragnuk","unique_name_component",NA,NA
+"HP338","Ritchie Coote","Ritchie","unique_name_component",NA,NA
+"HP338","Ritchie Coote","Coote","unique_name_component",NA,NA
+"HP339","Miranda Goshawk","Miranda","unique_name_component",NA,NA
+"HP339","Miranda Goshawk","Goshawk","unique_name_component",NA,NA
+"HP340","Lily Moon","Moon","unique_name_component",NA,NA
+"HP341","Livius","Livius","unique_name_component",NA,NA
+"HP342","Newton Scamander","Newton","unique_name_component",NA,NA
+"HP342","Newton Scamander","Scamander","unique_name_component",NA,NA
+"HP343","Ptolemy","Ptolemy","unique_name_component",NA,NA
+"HP344","Proudfoot","Proudfoot","unique_name_component",NA,NA
+"HP345","Jugson","Jugson","unique_name_component",NA,NA
+"HP346","Charity Burbage","Charity","unique_name_component",NA,NA
+"HP346","Charity Burbage","Burbage","unique_name_component",NA,NA
+"HP347","Fawcett","Fawcett","unique_name_component",NA,NA
+"HP348","Eric Whalley","Whalley","unique_name_component",NA,NA
+"HP350","Ernest Prang","Prang","unique_name_component",NA,NA
+"HP351","Bowman Wright","Bowman","unique_name_component",NA,NA
+"HP351","Bowman Wright","Wright","unique_name_component",NA,NA
+"HP352","Bozo","Bozo","unique_name_component",NA,NA
+"HP353","Fubster","Fubster","unique_name_component",NA,NA
+"HP354","Boa constrictor at the zoo","Boa","unique_name_component",NA,NA
+"HP354","Boa constrictor at the zoo","constrictor","unique_name_component",NA,NA
+"HP354","Boa constrictor at the zoo","zoo","unique_name_component",NA,NA
+"HP355","Gawain Robards","Gawain","unique_name_component",NA,NA
+"HP355","Gawain Robards","Robards","unique_name_component",NA,NA
+"HP356","Bodrod the Bearded","Bodrod","unique_name_component",NA,NA
+"HP356","Bodrod the Bearded","Bearded","unique_name_component",NA,NA
+"HP357","Bones family","family","unique_name_component",NA,NA
+"HP358","Gamp","Gamp","unique_name_component",NA,NA
+"HP359","Caradoc Dearborn","Caradoc","unique_name_component",NA,NA
+"HP359","Caradoc Dearborn","Dearborn","unique_name_component",NA,NA
+"HP361","Florence","Florence","unique_name_component",NA,NA
+"HP362","Bungy","Bungy","unique_name_component",NA,NA
+"HP363","Emeric Switch","Switch","unique_name_component",NA,NA
+"HP364","Dexter Fortescue","Dexter","unique_name_component",NA,NA
+"HP365","Derek","Derek","unique_name_component",NA,NA
+"HP366","Demetrius Prod","Demetrius","unique_name_component",NA,NA
+"HP366","Demetrius Prod","Prod","unique_name_component",NA,NA
+"HP367","Cuthbert Mockridge","Mockridge","unique_name_component",NA,NA
+"HP368","Daphne Greengrass","Daphne","unique_name_component",NA,NA
+"HP368","Daphne Greengrass","Greengrass","unique_name_component",NA,NA
+"HP369","Ciceron Harkiss","Ciceron","unique_name_component",NA,NA
+"HP369","Ciceron Harkiss","Harkiss","unique_name_component",NA,NA
+"HP370","Circe","Circe","unique_name_component",NA,NA
+"HP371","Eddie Carmichael","Eddie","unique_name_component",NA,NA
+"HP371","Eddie Carmichael","Carmichael","unique_name_component",NA,NA
+"HP372","Elfrida Cragg","Elfrida","unique_name_component",NA,NA
+"HP372","Elfrida Cragg","Cragg","unique_name_component",NA,NA
+"HP373","Eleanor Branstone","Eleanor","unique_name_component",NA,NA
+"HP373","Eleanor Branstone","Branstone","unique_name_component",NA,NA
+"HP374","Egbert the Egregious","Egbert","unique_name_component",NA,NA
+"HP374","Egbert the Egregious","Egregious","unique_name_component",NA,NA
+"HP375","Cliodna","Cliodna","unique_name_component",NA,NA
+"HP376","Hengist of Woodcroft","Hengist","unique_name_component",NA,NA
+"HP376","Hengist of Woodcroft","Woodcroft","unique_name_component",NA,NA
+"HP377","Hereward","Hereward","unique_name_component",NA,NA
+"HP378","Hassan Mostafa","Hassan","unique_name_component",NA,NA
+"HP378","Hassan Mostafa","Mostafa","unique_name_component",NA,NA
+"HP379","Augusta Longbottom","Augusta","unique_name_component",NA,NA
+"HP380","Arkie Philpott","Arkie","unique_name_component",NA,NA
+"HP380","Arkie Philpott","Philpott","unique_name_component",NA,NA
+"HP381","Arsenius Jigger","Arsenius","unique_name_component",NA,NA
+"HP381","Arsenius Jigger","Jigger","unique_name_component",NA,NA
+"HP382","Archie Aymslowe","Archie","unique_name_component",NA,NA
+"HP382","Archie Aymslowe","Aymslowe","unique_name_component",NA,NA
+"HP383","Angus Fleet","Angus","unique_name_component",NA,NA
+"HP383","Angus Fleet","Fleet","unique_name_component",NA,NA
+"HP384","Ivor Dillonsby","Ivor","unique_name_component",NA,NA
+"HP384","Ivor Dillonsby","Dillonsby","unique_name_component",NA,NA
+"HP385","Apollyon Pringle","Apollyon","unique_name_component",NA,NA
+"HP385","Apollyon Pringle","Pringle","unique_name_component",NA,NA
+"HP386","Araminta Meliflua Black","Araminta","unique_name_component",NA,NA
+"HP386","Araminta Meliflua Black","Meliflua","unique_name_component",NA,NA
+"HP387","Benjy Fenwick","Benjy","unique_name_component",NA,NA
+"HP387","Benjy Fenwick","Fenwick","unique_name_component",NA,NA
+"HP388","Gladys Gudgeon","Gladys","unique_name_component",NA,NA
+"HP388","Gladys Gudgeon","Gudgeon","unique_name_component",NA,NA
+"HP389","Binky","Binky","unique_name_component",NA,NA
+"HP390","Bertram Aubrey","Bertram","unique_name_component",NA,NA
+"HP390","Bertram Aubrey","Aubrey","unique_name_component",NA,NA
+"HP391","Gideon Prewett","Gideon","unique_name_component",NA,NA
+"HP392","Gibbon","Gibbon","unique_name_component",NA,NA
+"HP393","Barnabas Cuffe","Cuffe","unique_name_component",NA,NA
+"HP394","Graham Pritchard","Pritchard","unique_name_component",NA,NA
+"HP395","Gordon","Gordon","unique_name_component",NA,NA
+"HP396","Golgomath","Golgomath","unique_name_component",NA,NA
+"HP397","Basil","Basil","unique_name_component",NA,NA
+"HP398","Gregory the Smarmy","Smarmy","unique_name_component",NA,NA
+"HP399","Viktor Krum","Viktor","unique_name_component",NA,NA
+"HP399","Viktor Krum","Krum","unique_name_component",NA,NA
+"HP400","Winky","Winky","unique_name_component",NA,NA
+"HP401","Xenophilius Lovegood","Xenophilius","unique_name_component",NA,NA
+"HP402","Zacharias Smith","Zacharias","unique_name_component",NA,NA
+"HP403","Stanley Shunpike","Stanley","unique_name_component",NA,NA
+"HP403","Stanley Shunpike","Shunpike","unique_name_component",NA,NA
+"HP404","Tofty","Tofty","unique_name_component",NA,NA
+"HP405","Will","Will","unique_name_component",NA,NA
+"HP406","Olive Hornby","Olive","unique_name_component",NA,NA
+"HP406","Olive Hornby","Hornby","unique_name_component",NA,NA
+"HP407","Trevor","Trevor","unique_name_component",NA,NA
+"HP408","Wendelin the Weird","Wendelin","unique_name_component",NA,NA
+"HP408","Wendelin the Weird","Weird","unique_name_component",NA,NA
+"HP409","Walden Macnair","Walden","unique_name_component",NA,NA
+"HP409","Walden Macnair","Macnair","unique_name_component",NA,NA
+"HP411","Wagga Wagga Werewolf","Wagga","unique_name_component",NA,NA
+"HP411","Wagga Wagga Werewolf","Werewolf","unique_name_component",NA,NA
+"HP412","Wilbert Slinkhard","Wilbert","unique_name_component",NA,NA
+"HP412","Wilbert Slinkhard","Slinkhard","unique_name_component",NA,NA
+"HP413","Septima Vector","Septima","unique_name_component",NA,NA
+"HP413","Septima Vector","Vector","unique_name_component",NA,NA
+"HP414","Vasily Dimitrov","Vasily","unique_name_component",NA,NA
+"HP414","Vasily Dimitrov","Dimitrov","unique_name_component",NA,NA
+"HP415","Victoire Weasley","Victoire","unique_name_component",NA,NA
+"HP416","Vaisey","Vaisey","unique_name_component",NA,NA
+"HP418","Williamson","Williamson","unique_name_component",NA,NA
+"HP419","Willy Widdershins","Willy","unique_name_component",NA,NA
+"HP419","Willy Widdershins","Widdershins","unique_name_component",NA,NA
+"HP420","Wilkie Twycross","Wilkie","unique_name_component",NA,NA
+"HP420","Wilkie Twycross","Twycross","unique_name_component",NA,NA
+"HP421","Veronica Smethley","Veronica","unique_name_component",NA,NA
+"HP421","Veronica Smethley","Smethley","unique_name_component",NA,NA
+"HP422","Sanguini","Sanguini","unique_name_component",NA,NA
+"HP423","Stubby Boardman","Stubby","unique_name_component",NA,NA
+"HP423","Stubby Boardman","Boardman","unique_name_component",NA,NA
+"HP424","Summerby","Summerby","unique_name_component",NA,NA
+"HP425","Patrick Delaney-Podmore","Patrick","unique_name_component",NA,NA
+"HP425","Patrick Delaney-Podmore","Delaney-Podmore","unique_name_component",NA,NA
+"HP426","Pierre Bonaccord","Pierre","unique_name_component",NA,NA
+"HP426","Pierre Bonaccord","Bonaccord","unique_name_component",NA,NA
+"HP427","Loxias","Loxias","unique_name_component",NA,NA
+"HP428","Wilkes","Wilkes","unique_name_component",NA,NA
+"HP429","Percival Dumbledore","Percival","unique_name_component",NA,NA
+"HP430","Saul Croaker","Saul","unique_name_component",NA,NA
+"HP430","Saul Croaker","Croaker","unique_name_component",NA,NA
+"HP431","Stewart Ackerley","Stewart","unique_name_component",NA,NA
+"HP431","Stewart Ackerley","Ackerley","unique_name_component",NA,NA
+"HP432","Unicorn","Unicorn","unique_name_component",NA,NA
+"HP433","Urquhart","Urquhart","unique_name_component",NA,NA
+"HP434","Terence Higgs","Terence","unique_name_component",NA,NA
+"HP435","Silvanus Kettleburn","Silvanus","unique_name_component",NA,NA
+"HP435","Silvanus Kettleburn","Kettleburn","unique_name_component",NA,NA
+"HP437","Melinda Bobbin","Melinda","unique_name_component",NA,NA
+"HP437","Melinda Bobbin","Bobbin","unique_name_component",NA,NA
+"HP438","Skower","Skower","unique_name_component",NA,NA
+"HP439","Stebbins (Potter-era)","Stebbins","unique_name_component",NA,NA
+"HP439","Stebbins (Potter-era)","(Potter-era)","unique_name_component",NA,NA
+"HP440","Thorfinn Rowle","Thorfinn","unique_name_component",NA,NA
+"HP440","Thorfinn Rowle","Rowle","unique_name_component",NA,NA
+"HP441","Wilfred the Wistful","Wilfred","unique_name_component",NA,NA
+"HP441","Wilfred the Wistful","Wistful","unique_name_component",NA,NA
+"HP442","Orion Black","Orion","unique_name_component",NA,NA
+"HP443","Owner of the Railview Hotel","Owner","unique_name_component",NA,NA
+"HP443","Owner of the Railview Hotel","Railview","unique_name_component",NA,NA
+"HP443","Owner of the Railview Hotel","Hotel","unique_name_component",NA,NA
+"HP444","Tenebrus","Tenebrus","unique_name_component",NA,NA
+"HP445","Vicky Frobisher","Vicky","unique_name_component",NA,NA
+"HP445","Vicky Frobisher","Frobisher","unique_name_component",NA,NA
+"HP446","Summers","Summers","unique_name_component",NA,NA
+"HP447","Rupert Brookstanton","Rupert","unique_name_component",NA,NA
+"HP447","Rupert Brookstanton","Brookstanton","unique_name_component",NA,NA
+"HP448","Rose Zeller","Zeller","unique_name_component",NA,NA
+"HP449","Martha (disambiguation)","Martha","unique_name_component",NA,NA
+"HP450","Savage","Savage","unique_name_component",NA,NA
+"HP451","Warty Harris","Warty","unique_name_component",NA,NA
+"HP451","Warty Harris","Harris","unique_name_component",NA,NA
+"HP452","Patricia Stimpson","Patricia","unique_name_component",NA,NA
+"HP452","Patricia Stimpson","Stimpson","unique_name_component",NA,NA
+"HP453","Orla Quirke","Orla","unique_name_component",NA,NA
+"HP453","Orla Quirke","Quirke","unique_name_component",NA,NA
+"HP454","Wilhelmina Grubbly-Plank","Wilhelmina","unique_name_component",NA,NA
+"HP454","Wilhelmina Grubbly-Plank","Grubbly-Plank","unique_name_component",NA,NA
+"HP455","Marlene McKinnon","Marlene","unique_name_component",NA,NA
+"HP455","Marlene McKinnon","McKinnon","unique_name_component",NA,NA
+"HP456","Sally-Anne Perks","Sally-Anne","unique_name_component",NA,NA
+"HP456","Sally-Anne Perks","Perks","unique_name_component",NA,NA
+"HP457","Humphrey Belcher","Humphrey","unique_name_component",NA,NA
+"HP457","Humphrey Belcher","Belcher","unique_name_component",NA,NA
+"HP458","Quentin Trimble","Quentin","unique_name_component",NA,NA
+"HP458","Quentin Trimble","Trimble","unique_name_component",NA,NA
+"HP459","Perenelle Flamel","Perenelle","unique_name_component",NA,NA
+"HP460","Yvonne","Yvonne","unique_name_component",NA,NA
+"HP461","Otto Bagman","Otto","unique_name_component",NA,NA
+"HP462","Uric the Oddball","Uric","unique_name_component",NA,NA
+"HP462","Uric the Oddball","Oddball","unique_name_component",NA,NA
+"HP463","Norberta","Norberta","unique_name_component",NA,NA
+"HP464","Urg the Unclean","Urg","unique_name_component",NA,NA
+"HP464","Urg the Unclean","Unclean","unique_name_component",NA,NA
+"HP465","Mary Dorkins","Dorkins","unique_name_component",NA,NA
+"HP466","Phyllida Spore","Phyllida","unique_name_component",NA,NA
+"HP466","Phyllida Spore","Spore","unique_name_component",NA,NA
+"HP467","Owen Cauldwell","Owen","unique_name_component",NA,NA
+"HP467","Owen Cauldwell","Cauldwell","unique_name_component",NA,NA
+"HP468","Z. Nettles","Nettles","unique_name_component",NA,NA
+"HP469","Gilbert Wimple","Gilbert","unique_name_component",NA,NA
+"HP469","Gilbert Wimple","Wimple","unique_name_component",NA,NA
+"HP470","Vindictus Viridian","Vindictus","unique_name_component",NA,NA
+"HP470","Vindictus Viridian","Viridian","unique_name_component",NA,NA
+"HP471","Morag MacDougal","Morag","unique_name_component",NA,NA
+"HP471","Morag MacDougal","MacDougal","unique_name_component",NA,NA
+"HP472","Marjorie Dursley","Marjorie","unique_name_component",NA,NA
+"HP473","Prentice","Prentice","unique_name_component",NA,NA
+"HP474","Hetty Bayliss","Hetty","unique_name_component",NA,NA
+"HP474","Hetty Bayliss","Bayliss","unique_name_component",NA,NA
+"HP475","Janus Thickey","Janus","unique_name_component",NA,NA
+"HP475","Janus Thickey","Thickey","unique_name_component",NA,NA
+"HP476","Natalie McDonald","Natalie","unique_name_component",NA,NA
+"HP476","Natalie McDonald","McDonald","unique_name_component",NA,NA
+"HP477","Joey Jenkins","Joey","unique_name_component",NA,NA
+"HP477","Joey Jenkins","Jenkins","unique_name_component",NA,NA
+"HP478","Marsh","Marsh","unique_name_component",NA,NA
+"HP141","Tom Riddle","Voldemort","alternative_name","verified","manual"
+"HP141","Tom Riddle","Lord Voldemort","title","verified","manual"
+"HP141","Tom Riddle","Tom Marvolo Riddle","full_name","verified","manual"
+"HP141","Tom Riddle","You-Know-Who","epithet","verified","manual"
+"HP141","Tom Riddle","He-Who-Must-Not-Be-Named","epithet","verified","manual"
+"HP141","Tom Riddle","Dark Lord","contextual_epithet","needs_review","manual"
+"HP001","Harry Potter","Harry","alternative_name","verified","manual"
+"HP001","Harry Potter","The Boy Who Lived","epithet","verified","manual"
+"HP001","Harry Potter","The Chosen One","epithet","verified","manual"
+"HP001","Harry Potter","Potty","alternative_name","verified","manual"
+"HP002","Hermione Granger","Hermy","alterantive_name","verified","manual"
+"HP023","Severus Snape","Half-Blood Prince","epithet","verified","manual"
+"HP009","Ronald Weasley","Ron","alternative_name","verified","manual"
+"HP184","Vernon Dursley","Uncle Vernon","alterative_name","verified","manual"
+"HP024","Petunia Dursley","Aunt Petunia","alternative_name","verified","manual"
