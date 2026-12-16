@@ -157,7 +157,7 @@ ui <- page_navbar(
     title = "Harry Potter Network Visualizer",
     theme = bs_theme(version = 5),
     header = tags$head(
-      tags$link(rel = "icon", type = "image/png", href = "icon.png"),
+      tags$link(rel = "icon", type = "image/svg+xml", href = "Harry_Potter_HP.svg"),
       tags$style(HTML("
         /* Place visNetwork's Select by ID and Select by Group dropdowns on one row */
         #networkPlot > div:first-child {
