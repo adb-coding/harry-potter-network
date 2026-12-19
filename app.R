@@ -203,6 +203,10 @@ ui <- page_navbar(
           margin-bottom: 12px;
         }
         
+        .equal-valuebox {
+        height: 150px;
+        }
+        
         footer {
           position: fixed;
           bottom: 0;
@@ -272,11 +276,24 @@ ui <- page_navbar(
       # 
       # h3("Evolution of Harry Potter Network"),
       
-      p(""),
-      
       # valueboxes
+      layout_columns(
+        value_box(title = "Highest number of nodes", value = uiOutput(outputId  = "highest_nodes"),
+                  theme = "primary", fill = FALSE,
+                  showcase = fontawesome::fa_i("book"), showcase_layout = "left center",
+                  class = "equal-valuebox"),
+        value_box(title = "Character increase", value = textOutput(outputId = "pct_increase"), 
+                  theme = "primary", fill = FALSE,
+                  showcase = fontawesome::fa_i("arrow-trend-up"), showcase_layout = "left center",
+                  class = "equal-valuebox"),
+        value_box(title = "Character node increase", value = uiOutput(outputId = "degree_change"),
+                  theme = "primary", fill = FALSE,
+                  showcase = fontawesome::fa_i("users.rays"), showcase_layout = "left center",
+                  class = "equal-valuebox"),
+        width_columns = c(4,4,4)
+      ),
       
-      
+      hr(),
       h4("Network Structure"),
       
       selectInput(
@@ -531,7 +548,7 @@ server <- function(input, output){
 
 
   # Value Boxes -------------------------------------------------------------
-
+  # Page 1 value boxes
   output$nodes_val <- renderText({
     current_book()$statistics$network_stats$nodes
   })
@@ -547,6 +564,38 @@ server <- function(input, output){
   output$community_val <- renderText({
     current_book()$statistics$network_stats$communities
   })
+  
+  # Page 2 value boxes
+  output$highest_nodes <- renderUI({
+    book_name <- series_network_stats[which.max(series_network_stats$nodes), "book_label"]
+    book_nodes <- series_network_stats[which.max(series_network_stats$nodes), "nodes"]
+    
+    tagList(
+      book_name,
+      br(),
+      "Nodes: ",
+      paste(book_nodes)
+    )
+  })
+  
+  output$pct_increase <- renderText({
+    pct <- (series_network_stats$nodes[7] - series_network_stats$nodes[1]) / series_network_stats$nodes[1] * 100
+    paste0(pct, "%")
+  })
+  
+  output$degree_change <- renderUI({
+    load("output/series_character_change.rds")
+    
+    character <- series_character_change[which.max(series_character_change$degree_change),]
+    character_name <- character$canonical_name
+    character_increase <- character$degree_change
+    
+    tagList(
+      character_name,
+      br(),
+      paste(character_increase, " %")
+    )
+  })
 
   # Plot 1 - Network plot ---------------------------------------------------
   
@@ -555,8 +604,8 @@ server <- function(input, output){
   })
   
 
-  
-  
+  # Plot 2 - Bar plot -------------------------------------------------------
+
   output$barPlot <- renderPlotly({
     # network statistic chosen
     stat <- input$stats_select
@@ -574,7 +623,10 @@ server <- function(input, output){
           ) %>%
       layout(
         xaxis = list(title = "", categoryorder="total descending"),
-        yaxis = list(title = tools::toTitleCase(stat))
+        yaxis = list(title = tools::toTitleCase(stat)),
+        plot_bgcolor = "rgba(0,0,0,0)",
+        paper_bgcolor = "rgba(0,0,0,0)",
+        fig_bgcolor = "rgba(0,0,0,0)"
       )
     
   })
@@ -607,6 +659,8 @@ server <- function(input, output){
         yaxis=list(title=tools::toTitleCase(
           gsub("_", " ", metric)
         )),
+        paper_bgcolor = "rgba(0,0,0,0)",
+        plot_bgcolor = "rgba(0,0,0,0)",
         showlegend = FALSE
       )
   })
@@ -637,6 +691,8 @@ server <- function(input, output){
         yaxis=list(title=tools::toTitleCase(
           gsub("_", " ", metric)
         )),
+        paper_bgcolor = "rgba(0,0,0,0)",
+        plot_bgcolor = "rgba(0,0,0,0)",
         legend = list(title = list(text = "Character"))
       )
   })
@@ -679,7 +735,9 @@ server <- function(input, output){
           title = "Proportion of characters", 
           tickformat = ".0%",
           range = c(0,1)
-        )
+        ),
+        paper_bgcolor = "rgba(0,0,0,0)",
+        plot_bgcolor = "rgba(0,0,0,0)"
       )
   })  
 }

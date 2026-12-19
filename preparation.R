@@ -192,4 +192,27 @@ save(
 )
 
 
+# find the character who increased its degree the most during the series
+ids <- unique(series_character_list$id)
+characters_change <- list()
 
+for (i in seq_along(ids)){
+  # filter character one at time, with data for all the books he appeared
+  character_filter <- series_character_list %>%
+    filter(id == ids[i])
+  # extract the first and last book - getting the index position
+  character_filter_min <- which.min(character_filter$book_order)
+  character_filter_max <- which.max(character_filter$book_order)
+  character_filter_change <- (character_filter[character_filter_max, "degree"] - character_filter[character_filter_min, "degree"])/character_filter[character_filter_min, "degree"]
+  characters_change[[i]] <- data.frame(
+        id = character_filter$id[1],
+        canonical_name = character_filter$canonical_name[1],
+        book_appearances = character_filter_max,
+        degree_change = round(character_filter_change*100, 3)
+  )
+}
+
+series_character_change <- bind_rows(characters_change) %>%
+  filter(book_appearances >= 3)
+
+save(series_character_change, file = "output/series_character_change.rds")
